@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="tr">
 <head>
@@ -31,7 +30,7 @@
     overflow-x: hidden;
   }
 
-  /* MODAL OVERLAY */
+  /* MODAL */
   .modal-overlay {
     position: fixed; inset: 0;
     background: rgba(5,8,18,0.92);
@@ -62,7 +61,6 @@
     border-radius: 12px 12px 0 0;
   }
 
-  /* FIX: Modal close button */
   .modal-close {
     position: absolute;
     top: .8rem; right: .9rem;
@@ -112,11 +110,7 @@
     gap: .5rem;
     margin-bottom: 1.5rem;
   }
-  .remember-row input[type=checkbox] {
-    accent-color: var(--val);
-    width: 14px; height: 14px;
-    cursor: pointer;
-  }
+  .remember-row input[type=checkbox] { accent-color: var(--val); width: 14px; height: 14px; cursor: pointer; }
   .remember-row label { font-size: .78rem; color: var(--muted); cursor: pointer; }
 
   .btn-login {
@@ -147,12 +141,7 @@
   }
   .modal-error.show { display: block; }
 
-  /* ACCOUNTS HINT */
-  .accounts-hint {
-    margin-top: 1.2rem;
-    padding-top: 1rem;
-    border-top: 1px solid var(--border);
-  }
+  .accounts-hint { margin-top: 1.2rem; padding-top: 1rem; border-top: 1px solid var(--border); }
   .accounts-hint p { font-size: .72rem; color: var(--muted); margin-bottom: .6rem; letter-spacing: .3px; }
   .account-chips { display: flex; flex-wrap: wrap; gap: .4rem; }
   .chip {
@@ -182,20 +171,10 @@
     backdrop-filter: blur(10px);
   }
 
-  .logo {
-    font-family: 'Orbitron', monospace;
-    font-size: 1.4rem;
-    font-weight: 900;
-    letter-spacing: 2px;
-    color: #fff;
-  }
+  .logo { font-family: 'Orbitron', monospace; font-size: 1.4rem; font-weight: 900; letter-spacing: 2px; color: #fff; }
   .logo span { color: var(--val); }
 
-  .nav-links {
-    display: flex;
-    gap: 1.5rem;
-    list-style: none;
-  }
+  .nav-links { display: flex; gap: 1.5rem; list-style: none; }
   .nav-links a {
     color: var(--muted);
     text-decoration: none;
@@ -209,36 +188,18 @@
   .nav-links a:hover, .nav-links a.active { color: #fff; }
 
   .nav-right { display: flex; gap: .75rem; align-items: center; }
-
-  .nav-user {
-    display: flex;
-    align-items: center;
-    gap: .5rem;
-    font-size: .82rem;
-    color: var(--text);
-  }
+  .nav-user { display: flex; align-items: center; gap: .5rem; font-size: .82rem; color: var(--text); }
   .nav-avatar {
     width: 30px; height: 30px;
     border-radius: 4px;
     background: rgba(255,70,85,.15);
     border: 1px solid rgba(255,70,85,.3);
-    display: flex;
-    align-items: center;
-    justify-content: center;
+    display: flex; align-items: center; justify-content: center;
     font-size: .8rem;
   }
   .nav-username { font-weight: 600; }
 
-  .btn {
-    padding: .45rem 1.1rem;
-    border-radius: 4px;
-    font-size: .8rem;
-    font-weight: 600;
-    letter-spacing: .5px;
-    cursor: pointer;
-    border: none;
-    transition: all .2s;
-  }
+  .btn { padding: .45rem 1.1rem; border-radius: 4px; font-size: .8rem; font-weight: 600; letter-spacing: .5px; cursor: pointer; border: none; transition: all .2s; }
   .btn-ghost { background: transparent; border: 1px solid var(--border); color: var(--text); }
   .btn-ghost:hover { border-color: var(--val); color: var(--val); }
 
@@ -259,21 +220,9 @@
     pointer-events: none;
   }
 
-  .hero h1 {
-    font-family: 'Orbitron', monospace;
-    font-size: clamp(1.8rem, 4.5vw, 3.2rem);
-    font-weight: 900;
-    color: #fff;
-    letter-spacing: 3px;
-    line-height: 1.1;
-  }
+  .hero h1 { font-family: 'Orbitron', monospace; font-size: clamp(1.8rem, 4.5vw, 3.2rem); font-weight: 900; color: #fff; letter-spacing: 3px; line-height: 1.1; }
   .hero h1 em { color: var(--val); font-style: normal; }
-  .hero p {
-    margin-top: .8rem;
-    color: var(--muted);
-    font-size: .9rem;
-    letter-spacing: .5px;
-  }
+  .hero p { margin-top: .8rem; color: var(--muted); font-size: .9rem; letter-spacing: .5px; }
 
   .member-counter {
     display: inline-flex;
@@ -287,35 +236,13 @@
     font-size: .8rem;
     color: var(--muted);
   }
-  .member-count-num {
-    font-family: 'Orbitron', monospace;
-    font-size: 1rem;
-    font-weight: 700;
-    color: #fff;
-  }
-  .member-dot {
-    width: 7px; height: 7px;
-    border-radius: 50%;
-    background: var(--mc);
-    animation: pulse 2s infinite;
-  }
-  @keyframes pulse {
-    0%,100% { opacity: 1; }
-    50% { opacity: .4; }
-  }
+  .member-count-num { font-family: 'Orbitron', monospace; font-size: 1rem; font-weight: 700; color: #fff; }
+  .member-dot { width: 7px; height: 7px; border-radius: 50%; background: var(--mc); animation: pulse 2s infinite; }
+  @keyframes pulse { 0%,100% { opacity: 1; } 50% { opacity: .4; } }
 
   /* TABS */
-  .tabs-wrapper {
-    padding: 0 2rem;
-    margin-top: 2rem;
-    overflow-x: auto;
-  }
-  .tabs {
-    display: flex;
-    gap: .4rem;
-    border-bottom: 1px solid var(--border);
-    min-width: max-content;
-  }
+  .tabs-wrapper { padding: 0 2rem; margin-top: 2rem; overflow-x: auto; }
+  .tabs { display: flex; gap: .4rem; border-bottom: 1px solid var(--border); min-width: max-content; }
   .tab-btn {
     padding: .7rem 1.3rem;
     background: transparent;
@@ -336,22 +263,16 @@
   }
   .tab-btn:hover { color: #fff; }
   .tab-btn.active { color: #fff; }
-  .tab-btn[data-game="cs2"].active    { border-color: var(--cs2); color: var(--cs2); }
-  .tab-btn[data-game="hl"].active     { border-color: var(--hl); color: var(--hl); }
-  .tab-btn[data-game="csgo"].active   { border-color: var(--csgo); color: var(--csgo); }
-  .tab-btn[data-game="mc"].active     { border-color: var(--mc); color: var(--mc); }
-  .tab-btn[data-game="val"].active    { border-color: var(--val); color: var(--val); }
-  .tab-btn[data-section="tourn"].active { border-color: #a855f7; color: #a855f7; }
+  .tab-btn[data-game="cs2"].active  { border-color: var(--cs2); color: var(--cs2); }
+  .tab-btn[data-game="hl"].active   { border-color: var(--hl); color: var(--hl); }
+  .tab-btn[data-game="csgo"].active { border-color: var(--csgo); color: var(--csgo); }
+  .tab-btn[data-game="mc"].active   { border-color: var(--mc); color: var(--mc); }
+  .tab-btn[data-game="val"].active  { border-color: var(--val); color: var(--val); }
 
   .game-dot { width: 7px; height: 7px; border-radius: 50%; flex-shrink: 0; }
 
   /* CONTENT */
-  .content-area {
-    padding: 2rem 2rem 4rem;
-    max-width: 1200px;
-    margin: 0 auto;
-  }
-
+  .content-area { padding: 2rem 2rem 4rem; max-width: 1200px; margin: 0 auto; }
   .game-panel { display: none; }
   .game-panel.active { display: block; }
 
@@ -368,399 +289,121 @@
     position: relative;
     overflow: hidden;
   }
-  .game-header::before {
-    content: '';
-    position: absolute;
-    top: 0; left: 0; right: 0;
-    height: 2px;
-  }
+  .game-header::before { content: ''; position: absolute; top: 0; left: 0; right: 0; height: 2px; }
   #panel-cs2  .game-header::before { background: var(--cs2); }
   #panel-hl   .game-header::before { background: var(--hl); }
   #panel-csgo .game-header::before { background: var(--csgo); }
   #panel-mc   .game-header::before { background: var(--mc); }
   #panel-val  .game-header::before { background: var(--val); }
 
-  .game-icon {
-    width: 60px; height: 60px;
-    border-radius: 8px;
-    display: flex; align-items: center; justify-content: center;
-    font-size: 1.8rem;
-    flex-shrink: 0;
-  }
-  .game-title {
-    font-family: 'Orbitron', monospace;
-    font-size: 1.3rem;
-    font-weight: 900;
-    color: #fff;
-    letter-spacing: 2px;
-  }
+  .game-icon { width: 60px; height: 60px; border-radius: 8px; display: flex; align-items: center; justify-content: center; font-size: 1.8rem; flex-shrink: 0; }
+  .game-title { font-family: 'Orbitron', monospace; font-size: 1.3rem; font-weight: 900; color: #fff; letter-spacing: 2px; }
   .game-tagline { color: var(--muted); font-size: .83rem; margin-top: .3rem; line-height: 1.5; }
   .game-meta { display: flex; gap: .8rem; margin-top: .7rem; flex-wrap: wrap; }
-  .meta-badge {
-    background: var(--bg3);
-    border: 1px solid var(--border);
-    padding: .18rem .65rem;
-    border-radius: 20px;
-    font-size: .7rem;
-    color: var(--muted);
-    letter-spacing: .5px;
-  }
+  .meta-badge { background: var(--bg3); border: 1px solid var(--border); padding: .18rem .65rem; border-radius: 20px; font-size: .7rem; color: var(--muted); letter-spacing: .5px; }
 
-  /* MAIN LAYOUT */
-  .panel-layout {
-    display: grid;
-    grid-template-columns: 1fr 340px;
-    gap: 1.25rem;
-  }
+  /* LAYOUT */
+  .panel-layout { display: grid; grid-template-columns: 1fr 340px; gap: 1.25rem; }
   @media (max-width: 860px) { .panel-layout { grid-template-columns: 1fr; } }
 
   /* CARDS */
-  .card {
-    background: var(--bg2);
-    border: 1px solid var(--border);
-    border-radius: 8px;
-    overflow: hidden;
-    margin-bottom: 1.25rem;
-  }
+  .card { background: var(--bg2); border: 1px solid var(--border); border-radius: 8px; overflow: hidden; margin-bottom: 1.25rem; }
   .card:last-child { margin-bottom: 0; }
 
-  .card-header {
-    padding: .8rem 1.1rem;
-    border-bottom: 1px solid var(--border);
-    display: flex;
-    align-items: center;
-    gap: .6rem;
-  }
+  .card-header { padding: .8rem 1.1rem; border-bottom: 1px solid var(--border); display: flex; align-items: center; gap: .6rem; }
   .card-header-icon { font-size: .95rem; }
-  .card-header-title {
-    font-family: 'Orbitron', monospace;
-    font-size: .65rem;
-    font-weight: 700;
-    letter-spacing: 1.5px;
-    color: #fff;
-    text-transform: uppercase;
-    flex: 1;
-  }
+  .card-header-title { font-family: 'Orbitron', monospace; font-size: .65rem; font-weight: 700; letter-spacing: 1.5px; color: #fff; text-transform: uppercase; flex: 1; }
 
   /* NEW THREAD */
-  .new-thread-area {
-    padding: 1rem 1.1rem;
-    border-bottom: 1px solid var(--border);
-    display: flex;
-    gap: .7rem;
-    align-items: flex-start;
-  }
+  .new-thread-area { padding: 1rem 1.1rem; border-bottom: 1px solid var(--border); display: flex; gap: .7rem; align-items: flex-start; }
   .new-thread-area.hidden { display: none; }
 
-  .compose-avatar {
-    width: 32px; height: 32px;
-    border-radius: 4px;
-    background: rgba(255,70,85,.15);
-    border: 1px solid rgba(255,70,85,.3);
-    display: flex; align-items: center; justify-content: center;
-    font-size: .75rem;
-    flex-shrink: 0;
-  }
-
+  .compose-avatar { width: 32px; height: 32px; border-radius: 4px; background: rgba(255,70,85,.15); border: 1px solid rgba(255,70,85,.3); display: flex; align-items: center; justify-content: center; font-size: .75rem; flex-shrink: 0; }
   .compose-box { flex: 1; }
-  .compose-input {
-    width: 100%;
-    background: var(--bg3);
-    border: 1px solid var(--border);
-    border-radius: 6px;
-    padding: .55rem .85rem;
-    color: var(--text);
-    font-size: .83rem;
-    font-family: 'Inter', sans-serif;
-    outline: none;
-    transition: border-color .2s;
-    resize: none;
-    height: 38px;
-  }
+  .compose-input { width: 100%; background: var(--bg3); border: 1px solid var(--border); border-radius: 6px; padding: .55rem .85rem; color: var(--text); font-size: .83rem; font-family: 'Inter', sans-serif; outline: none; transition: border-color .2s; resize: none; height: 38px; }
   .compose-input:focus { border-color: var(--val); height: 70px; }
-
-  .compose-actions {
-    display: flex;
-    justify-content: flex-end;
-    margin-top: .5rem;
-  }
-  .btn-post {
-    background: var(--val);
-    color: #fff;
-    border: none;
-    border-radius: 5px;
-    padding: .38rem .9rem;
-    font-family: 'Orbitron', monospace;
-    font-size: .62rem;
-    font-weight: 700;
-    letter-spacing: 1px;
-    cursor: pointer;
-    transition: background .2s;
-  }
+  .compose-actions { display: flex; justify-content: flex-end; margin-top: .5rem; }
+  .btn-post { background: var(--val); color: #fff; border: none; border-radius: 5px; padding: .38rem .9rem; font-family: 'Orbitron', monospace; font-size: .62rem; font-weight: 700; letter-spacing: 1px; cursor: pointer; transition: background .2s; }
   .btn-post:hover { background: #ff6070; }
 
-  .login-prompt {
-    padding: .9rem 1.1rem;
-    border-bottom: 1px solid var(--border);
-    font-size: .78rem;
-    color: var(--muted);
-  }
-  .login-prompt span {
-    color: var(--val);
-    cursor: pointer;
-    font-weight: 600;
-  }
+  .login-prompt { padding: .9rem 1.1rem; border-bottom: 1px solid var(--border); font-size: .78rem; color: var(--muted); }
+  .login-prompt span { color: var(--val); cursor: pointer; font-weight: 600; }
   .login-prompt span:hover { text-decoration: underline; }
 
   /* THREAD ITEMS */
   .thread-list { padding: .3rem 0; }
-  .thread-item {
-    display: flex;
-    align-items: flex-start;
-    gap: .85rem;
-    padding: .85rem 1.1rem;
-    border-bottom: 1px solid var(--border);
-    cursor: pointer;
-    transition: background .12s;
-  }
+  .thread-item { display: flex; align-items: flex-start; gap: .85rem; padding: .85rem 1.1rem; border-bottom: 1px solid var(--border); cursor: pointer; transition: background .12s; }
   .thread-item:last-child { border-bottom: none; }
   .thread-item:hover { background: var(--bg3); }
 
-  .thread-avatar {
-    width: 34px; height: 34px;
-    border-radius: 4px;
-    background: var(--bg3);
-    display: flex; align-items: center; justify-content: center;
-    font-size: .8rem;
-    flex-shrink: 0;
-    border: 1px solid var(--border);
-    font-weight: 700;
-    color: var(--text);
-    font-family: 'Orbitron', monospace;
-    font-size: .65rem;
-  }
-
+  .thread-avatar { width: 34px; height: 34px; border-radius: 4px; background: var(--bg3); display: flex; align-items: center; justify-content: center; font-size: .65rem; flex-shrink: 0; border: 1px solid var(--border); font-weight: 700; color: var(--text); font-family: 'Orbitron', monospace; }
   .thread-content { flex: 1; min-width: 0; }
   .thread-title { font-size: .86rem; color: var(--text); font-weight: 500; line-height: 1.35; }
   .thread-item:hover .thread-title { color: #fff; }
   .thread-meta { font-size: .7rem; color: var(--muted); margin-top: .28rem; }
-  .thread-stats {
-    margin-left: auto;
-    text-align: right;
-    flex-shrink: 0;
-    font-size: .7rem;
-    color: var(--muted);
-  }
+  .thread-stats { margin-left: auto; text-align: right; flex-shrink: 0; font-size: .7rem; color: var(--muted); }
   .thread-count { font-family: 'Orbitron', monospace; font-size: .82rem; color: var(--text); font-weight: 700; }
 
-  .tag {
-    display: inline-block;
-    padding: .13rem .5rem;
-    border-radius: 3px;
-    font-size: .62rem;
-    font-weight: 700;
-    letter-spacing: .5px;
-    text-transform: uppercase;
-    margin-right: .3rem;
-  }
+  .tag { display: inline-block; padding: .13rem .5rem; border-radius: 3px; font-size: .62rem; font-weight: 700; letter-spacing: .5px; text-transform: uppercase; margin-right: .3rem; }
   .tag-hot  { background: rgba(255,70,85,.15); color: var(--val); }
   .tag-new  { background: rgba(110,168,50,.15); color: var(--mc); }
   .tag-pin  { background: rgba(27,140,227,.15); color: var(--hl); }
   .tag-tip  { background: rgba(248,152,32,.15); color: var(--cs2); }
   .tag-user { background: rgba(168,85,247,.15); color: #a855f7; }
 
-  /* SIDEBAR */
-  .info-card { }
-
-  .info-row {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    padding: .5rem 1.1rem;
-    border-bottom: 1px solid var(--border);
-    font-size: .82rem;
-  }
+  /* SIDEBAR INFO */
+  .info-row { display: flex; justify-content: space-between; align-items: center; padding: .5rem 1.1rem; border-bottom: 1px solid var(--border); font-size: .82rem; }
   .info-row:last-child { border-bottom: none; }
   .info-key { color: var(--muted); }
   .info-val { color: #fff; font-weight: 500; font-size: .8rem; }
 
-  .tip-box {
-    background: var(--bg3);
-    border-left: 3px solid;
-    border-radius: 0 5px 5px 0;
-    padding: .75rem .9rem;
-    margin: .5rem 1.1rem;
-    font-size: .8rem;
-    line-height: 1.6;
-    color: var(--text);
-  }
+  .tip-box { background: var(--bg3); border-left: 3px solid; border-radius: 0 5px 5px 0; padding: .75rem .9rem; margin: .5rem 1.1rem; font-size: .8rem; line-height: 1.6; color: var(--text); }
   .tip-box:last-child { margin-bottom: .8rem; }
 
-  /* WEAPON TABLE */
+  /* TABLES */
   .table-wrap { overflow-x: auto; }
   .w-table { width: 100%; border-collapse: collapse; font-size: .78rem; }
-  .w-table th {
-    text-align: left; padding: .5rem .8rem;
-    font-family: 'Orbitron', monospace;
-    font-size: .58rem;
-    letter-spacing: 1px;
-    color: var(--muted);
-    border-bottom: 1px solid var(--border);
-    white-space: nowrap;
-  }
-  .w-table td {
-    padding: .5rem .8rem;
-    border-bottom: 1px solid var(--border);
-    color: var(--text);
-  }
+  .w-table th { text-align: left; padding: .5rem .8rem; font-family: 'Orbitron', monospace; font-size: .58rem; letter-spacing: 1px; color: var(--muted); border-bottom: 1px solid var(--border); white-space: nowrap; }
+  .w-table td { padding: .5rem .8rem; border-bottom: 1px solid var(--border); color: var(--text); }
   .w-table tr:last-child td { border-bottom: none; }
   .w-table tr:hover td { background: var(--bg3); }
 
   /* PROGRESS BAR */
-  .prog-row {
-    display: flex; align-items: center; gap: .7rem;
-    padding: .4rem 1.1rem;
-    font-size: .78rem;
-  }
+  .prog-row { display: flex; align-items: center; gap: .7rem; padding: .4rem 1.1rem; font-size: .78rem; }
   .prog-label { color: var(--muted); width: 90px; flex-shrink: 0; font-size: .75rem; }
   .prog-bar { flex: 1; height: 3px; background: var(--bg3); border-radius: 2px; overflow: hidden; }
   .prog-fill { height: 100%; border-radius: 2px; }
   .prog-num { color: var(--text); width: 32px; text-align: right; font-family: 'Orbitron', monospace; font-size: .65rem; }
 
   /* TIMELINE */
-  .tl-item {
-    display: flex; gap: .9rem;
-    padding: .55rem 1.1rem;
-    font-size: .8rem;
-    border-bottom: 1px solid var(--border);
-  }
+  .tl-item { display: flex; gap: .9rem; padding: .55rem 1.1rem; font-size: .8rem; border-bottom: 1px solid var(--border); }
   .tl-item:last-child { border-bottom: none; }
   .tl-year { font-family: 'Orbitron', monospace; font-size: .65rem; color: var(--muted); width: 42px; flex-shrink: 0; padding-top: .15rem; }
   .tl-dot { width: 7px; height: 7px; border-radius: 50%; margin-top: 5px; flex-shrink: 0; }
   .tl-text { color: var(--text); line-height: 1.5; }
 
-  /* TOURNAMENTS */
-  .tourn-card {
-    background: var(--bg2);
-    border: 1px solid var(--border);
-    border-radius: 8px;
-    overflow: hidden;
-    margin-bottom: 1rem;
-    position: relative;
-  }
-  .tourn-card::before {
-    content: '';
-    position: absolute;
-    top: 0; left: 0; right: 0;
-    height: 2px;
-  }
-  .tourn-card.cs2::before { background: var(--cs2); }
-  .tourn-card.val::before { background: var(--val); }
+  /* AGENT GRID */
+  .agent-grid { display: grid; grid-template-columns: repeat(2,1fr); gap: .5rem; padding: .7rem 1.1rem .9rem; }
+  .agent-card { background: var(--bg3); border: 1px solid var(--border); border-radius: 6px; padding: .6rem .8rem; }
+  .agent-role { font-size: .6rem; color: var(--muted); letter-spacing: .8px; text-transform: uppercase; margin-bottom: .2rem; }
+  .agent-name { font-family: 'Orbitron', monospace; font-size: .75rem; font-weight: 700; color: #fff; margin-bottom: .3rem; }
+  .agent-desc { font-size: .7rem; color: var(--text); line-height: 1.5; }
 
-  .tourn-header {
-    padding: 1.2rem 1.4rem 1rem;
-    display: flex;
-    align-items: flex-start;
-    gap: 1rem;
-  }
-  .tourn-icon {
-    font-size: 2rem;
-    flex-shrink: 0;
-    line-height: 1;
-  }
-  .tourn-name {
-    font-family: 'Orbitron', monospace;
-    font-size: 1rem;
-    font-weight: 900;
-    color: #fff;
-    letter-spacing: 1.5px;
-    line-height: 1.2;
-  }
-  .tourn-sub { font-size: .78rem; color: var(--muted); margin-top: .25rem; }
-  .tourn-badges { display: flex; gap: .5rem; flex-wrap: wrap; margin-top: .6rem; }
-  .tourn-badge {
-    padding: .18rem .65rem;
-    border-radius: 20px;
-    font-size: .68rem;
-    border: 1px solid;
-    font-weight: 600;
-    letter-spacing: .5px;
-  }
-  .badge-ended { background: rgba(90,101,128,.1); border-color: rgba(90,101,128,.4); color: var(--muted); }
-  .badge-upcoming { background: rgba(27,140,227,.1); border-color: rgba(27,140,227,.4); color: var(--hl); }
-  .badge-prize { background: rgba(255,215,0,.1); border-color: rgba(255,215,0,.4); color: var(--csgo); }
-  .badge-game-cs2 { background: rgba(248,152,32,.1); border-color: rgba(248,152,32,.4); color: var(--cs2); }
-  .badge-game-val { background: rgba(255,70,85,.08); border-color: rgba(255,70,85,.3); color: var(--val); }
+  /* STAT CHIPS */
+  .stat-row { display: flex; gap: .5rem; flex-wrap: wrap; padding: .6rem 1.1rem; }
+  .stat-chip { background: var(--bg3); border: 1px solid var(--border); border-radius: 5px; padding: .45rem .8rem; font-size: .72rem; color: var(--text); }
+  .stat-chip strong { color: #fff; font-family: 'Orbitron', monospace; font-size: .78rem; display: block; margin-bottom: .1rem; }
 
-  .tourn-body { padding: 0 1.4rem 1.2rem; }
-  .tourn-stages {
-    display: flex;
-    gap: .5rem;
-    flex-wrap: wrap;
-    margin-bottom: 1rem;
-  }
-  .stage-pill {
-    background: var(--bg3);
-    border: 1px solid var(--border);
-    border-radius: 5px;
-    padding: .3rem .75rem;
-    font-size: .72rem;
-    color: var(--text);
-  }
-  .stage-pill.done { opacity: .5; text-decoration: line-through; }
-  .stage-pill.winner { border-color: var(--csgo); color: var(--csgo); background: rgba(255,215,0,.06); }
+  /* MAP LIST */
+  .map-list { padding: .4rem 0; }
+  .map-row { display: flex; align-items: center; gap: .8rem; padding: .5rem 1.1rem; border-bottom: 1px solid var(--border); font-size: .8rem; }
+  .map-row:last-child { border-bottom: none; }
+  .map-name { color: #fff; font-weight: 500; flex: 1; }
+  .map-meta { font-size: .7rem; color: var(--muted); }
+  .map-badge { background: var(--bg3); border: 1px solid var(--border); border-radius: 3px; padding: .1rem .45rem; font-size: .62rem; color: var(--muted); margin-left: .4rem; }
 
-  .tourn-teams {
-    display: grid;
-    grid-template-columns: repeat(4, 1fr);
-    gap: .4rem;
-    margin-bottom: 1rem;
-  }
-  @media (max-width: 600px) { .tourn-teams { grid-template-columns: repeat(3, 1fr); } }
-
-  .team-chip {
-    background: var(--bg3);
-    border: 1px solid var(--border);
-    border-radius: 5px;
-    padding: .35rem .5rem;
-    font-size: .68rem;
-    color: var(--muted);
-    text-align: center;
-    white-space: nowrap;
-    overflow: hidden;
-    text-overflow: ellipsis;
-  }
-  .team-chip.highlight { border-color: rgba(255,215,0,.3); color: var(--csgo); background: rgba(255,215,0,.05); }
-  .team-chip.champion { border-color: rgba(255,215,0,.6); color: var(--csgo); background: rgba(255,215,0,.12); font-weight: 700; }
-
-  .tourn-info-grid {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: .4rem;
-  }
-  .tourn-info-box {
-    background: var(--bg3);
-    border: 1px solid var(--border);
-    border-radius: 5px;
-    padding: .55rem .8rem;
-  }
-  .tib-label { font-size: .62rem; color: var(--muted); letter-spacing: .8px; text-transform: uppercase; margin-bottom: .2rem; }
-  .tib-val { font-family: 'Orbitron', monospace; font-size: .85rem; font-weight: 700; color: #fff; }
-
-  /* WINNER BOX */
-  .winner-box {
-    background: rgba(255,215,0,.05);
-    border: 1px solid rgba(255,215,0,.25);
-    border-radius: 6px;
-    padding: .7rem 1rem;
-    margin-bottom: 1rem;
-    display: flex;
-    align-items: center;
-    gap: .7rem;
-  }
-  .winner-trophy { font-size: 1.3rem; }
-  .winner-label { font-size: .62rem; color: var(--csgo); letter-spacing: 1px; text-transform: uppercase; margin-bottom: .15rem; }
-  .winner-name { font-family: 'Orbitron', monospace; font-size: .9rem; font-weight: 900; color: #fff; }
+  /* SECTION HEADING */
+  .section-label { font-family: 'Orbitron', monospace; font-size: .6rem; color: var(--muted); letter-spacing: 1px; padding: .6rem 1.1rem .3rem; }
 
   /* SCROLLBAR */
   ::-webkit-scrollbar { width: 5px; height: 5px; }
@@ -768,10 +411,7 @@
   ::-webkit-scrollbar-thumb { background: var(--border); border-radius: 3px; }
 
   /* NEW POST ANIMATION */
-  @keyframes slideIn {
-    from { opacity: 0; transform: translateY(-10px); }
-    to   { opacity: 1; transform: translateY(0); }
-  }
+  @keyframes slideIn { from { opacity: 0; transform: translateY(-10px); } to { opacity: 1; transform: translateY(0); } }
   .thread-item.new-post { animation: slideIn .3s ease; }
 </style>
 </head>
@@ -780,27 +420,19 @@
 <!-- LOGIN MODAL -->
 <div class="modal-overlay" id="loginOverlay">
   <div class="modal">
-    <!-- FIX: Close button added -->
     <button class="modal-close" onclick="closeLogin()" title="Kapat">✕</button>
-
     <div class="modal-logo">FRAG<span>ZONE</span></div>
     <div class="modal-sub">Türkiye'nin oyuncu topluluğuna hoşgeldin</div>
-
     <div class="modal-error" id="loginError">Kullanıcı adı veya şifre hatalı.</div>
-
     <label class="field-label">Kullanıcı Adı</label>
     <input class="field-input" type="text" id="loginUser" placeholder="kullaniciadi" autocomplete="username" />
-
     <label class="field-label">Şifre</label>
     <input class="field-input" type="password" id="loginPass" placeholder="••••••••" autocomplete="current-password" />
-
     <div class="remember-row">
       <input type="checkbox" id="rememberMe" />
       <label for="rememberMe">Beni hatırla</label>
     </div>
-
     <button class="btn-login" onclick="doLogin()">GİRİŞ YAP</button>
-
     <div class="accounts-hint">
       <p>Hızlı giriş için bir hesap seç:</p>
       <div class="account-chips">
@@ -819,8 +451,7 @@
 <nav>
   <div class="logo">FRAG<span>ZONE</span></div>
   <ul class="nav-links">
-    <li><a href="#" class="active" id="navForum" onclick="switchNav('forum');switchTab('cs2');return false;">Forum</a></li>
-    <li><a href="#" id="navTourn" onclick="switchNav('tourn');switchTab('tourn');return false;">Turnuvalar</a></li>
+    <li><a href="#" class="active">Forum</a></li>
   </ul>
   <div class="nav-right">
     <div class="nav-user" id="navUser">
@@ -845,23 +476,20 @@
 <!-- TABS -->
 <div class="tabs-wrapper">
   <div class="tabs">
-    <button class="tab-btn active" data-game="cs2"   onclick="switchTab('cs2')">
+    <button class="tab-btn active" data-game="cs2"  onclick="switchTab('cs2')">
       <span class="game-dot" style="background:#F89820"></span> CS2
     </button>
-    <button class="tab-btn" data-game="hl"    onclick="switchTab('hl')">
+    <button class="tab-btn" data-game="hl"   onclick="switchTab('hl')">
       <span class="game-dot" style="background:#1B8CE3"></span> HALF-LIFE
     </button>
-    <button class="tab-btn" data-game="csgo"  onclick="switchTab('csgo')">
+    <button class="tab-btn" data-game="csgo" onclick="switchTab('csgo')">
       <span class="game-dot" style="background:#FFD700"></span> CS:GO
     </button>
-    <button class="tab-btn" data-game="mc"    onclick="switchTab('mc')">
+    <button class="tab-btn" data-game="mc"   onclick="switchTab('mc')">
       <span class="game-dot" style="background:#6EA832"></span> MINECRAFT
     </button>
-    <button class="tab-btn" data-game="val"   onclick="switchTab('val')">
+    <button class="tab-btn" data-game="val"  onclick="switchTab('val')">
       <span class="game-dot" style="background:#FF4655"></span> VALORANT
-    </button>
-    <button class="tab-btn" data-section="tourn" onclick="switchTab('tourn')">
-      <span class="game-dot" style="background:#a855f7"></span> TURNUVALAR
     </button>
   </div>
 </div>
@@ -875,60 +503,104 @@
       <div class="game-icon" style="background:rgba(248,152,32,.1);border:1px solid rgba(248,152,32,.3)">🎯</div>
       <div>
         <div class="game-title" style="color:var(--cs2)">COUNTER-STRIKE 2</div>
-        <div class="game-tagline">Valve'ın Source 2 motoruyla yeniden inşa ettiği taktiksel FPS.<br>21 Eylül 2023'te CS:GO'nun yerini aldı.</div>
+        <div class="game-tagline">Valve'ın Source 2 motoruyla yeniden inşa ettiği taktiksel FPS.<br>21 Eylül 2023'te CS:GO'nun yerini aldı. Sub-tick mimarisi ile doğruluk arttı.</div>
         <div class="game-meta">
           <span class="meta-badge">📅 2023</span>
           <span class="meta-badge">🖥 PC / Steam</span>
-          <span class="meta-badge">🆓 Ücretsiz</span>
+          <span class="meta-badge">🆓 Ücretsiz (F2P)</span>
+          <span class="meta-badge">⚙️ Source 2</span>
+          <span class="meta-badge">👥 25 milyon+ aylık aktif oyuncu</span>
         </div>
       </div>
     </div>
 
     <div class="panel-layout">
+      <!-- ANA İÇERİK -->
       <div>
         <div class="card">
-          <div class="card-header">
-            <span class="card-header-icon">💬</span>
-            <span class="card-header-title">Güncel Konular</span>
-          </div>
-          <!-- FIX: Only logged-in users can post -->
+          <div class="card-header"><span class="card-header-icon">💬</span><span class="card-header-title">Güncel Konular</span></div>
           <div id="compose-cs2" class="new-thread-area hidden">
             <div class="compose-avatar" id="composeAvatar-cs2"></div>
             <div class="compose-box">
               <textarea class="compose-input" id="composeInput-cs2" placeholder="CS2 hakkında bir şeyler yaz..."></textarea>
-              <div class="compose-actions">
-                <button class="btn-post" onclick="postThread('cs2')">GÖNDER</button>
-              </div>
+              <div class="compose-actions"><button class="btn-post" onclick="postThread('cs2')">GÖNDER</button></div>
             </div>
           </div>
-          <div class="login-prompt" id="loginPrompt-cs2">
-            Konu açmak için <span onclick="showLogin()">giriş yap</span>.
-          </div>
+          <div class="login-prompt" id="loginPrompt-cs2">Konu açmak için <span onclick="showLogin()">giriş yap</span>.</div>
           <div class="thread-list" id="threads-cs2">
             <div class="thread-item">
               <div class="thread-avatar">SN</div>
-              <div class="thread-content"><div class="thread-title"><span class="tag tag-hot">HOT</span>CS2'de tick rate değişti mi gerçekten?</div><div class="thread-meta">xXSniper99Xx · 3 saat önce</div></div>
+              <div class="thread-content"><div class="thread-title"><span class="tag tag-hot">HOT</span>CS2'de sub-tick sistemi gerçekten fark yaratıyor mu?</div><div class="thread-meta">xXSniper99Xx · 3 saat önce</div></div>
               <div class="thread-stats"><div class="thread-count">247</div><div>yanıt</div></div>
             </div>
             <div class="thread-item">
               <div class="thread-avatar">KK</div>
-              <div class="thread-content"><div class="thread-title"><span class="tag tag-new">YENİ</span>En değerli skin kombinasyonları 2025</div><div class="thread-meta">KaplamaKing · 1 gün önce</div></div>
+              <div class="thread-content"><div class="thread-title"><span class="tag tag-new">YENİ</span>En değerli skin kombinasyonları 2025 — AK-47 Redline hâlâ kazanır mı?</div><div class="thread-meta">KaplamaKing · 1 gün önce</div></div>
               <div class="thread-stats"><div class="thread-count">83</div><div>yanıt</div></div>
             </div>
             <div class="thread-item">
               <div class="thread-avatar">AD</div>
-              <div class="thread-content"><div class="thread-title"><span class="tag tag-pin">SABİT</span>Premier Rating sistemi rehberi — başlangıç kılavuzu</div><div class="thread-meta">Admin · Sabitlendi</div></div>
+              <div class="thread-content"><div class="thread-title"><span class="tag tag-pin">SABİT</span>Premier Rating sistemi rehberi — başlangıç kılavuzu (güncel)</div><div class="thread-meta">Admin · Sabitlendi</div></div>
               <div class="thread-stats"><div class="thread-count">512</div><div>yanıt</div></div>
             </div>
             <div class="thread-item">
               <div class="thread-avatar">FB</div>
-              <div class="thread-content"><div class="thread-title">Grafik ayarları — 144Hz için en iyi config</div><div class="thread-meta">FPSBooster · 5 saat önce</div></div>
+              <div class="thread-content"><div class="thread-title">Grafik ayarları — 240Hz için en iyi config ve launch options</div><div class="thread-meta">FPSBooster · 5 saat önce</div></div>
               <div class="thread-stats"><div class="thread-count">61</div><div>yanıt</div></div>
             </div>
+            <div class="thread-item">
+              <div class="thread-avatar">MP</div>
+              <div class="thread-content"><div class="thread-title"><span class="tag tag-tip">İPUCU</span>Mirage bombsite A — 2025 meta duman pozisyonları (video)</div><div class="thread-meta">MapPro · 12 saat önce</div></div>
+              <div class="thread-stats"><div class="thread-count">39</div><div>yanıt</div></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- SİLAH TABLOSU -->
+        <div class="card">
+          <div class="card-header"><span class="card-header-icon">🔫</span><span class="card-header-title">Popüler Silahlar — Hasar & Maliyet</span></div>
+          <div class="table-wrap">
+            <table class="w-table">
+              <thead>
+                <tr>
+                  <th>SİLAH</th>
+                  <th>FİYAT</th>
+                  <th>KAFA HASARI</th>
+                  <th>VÜCUT</th>
+                  <th>MERMİ</th>
+                  <th>AÇIKLAMA</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr><td style="color:#fff">AK-47</td><td style="color:var(--cs2)">$2.700</td><td>111</td><td>36</td><td>30</td><td style="color:var(--muted)">T tarafı rifleı, one-tap king</td></tr>
+                <tr><td style="color:#fff">M4A4</td><td style="color:var(--cs2)">$3.100</td><td>92</td><td>33</td><td>30</td><td style="color:var(--muted)">CT tarafı standart rifle</td></tr>
+                <tr><td style="color:#fff">M4A1-S</td><td style="color:var(--cs2)">$2.900</td><td>86</td><td>31</td><td>25</td><td style="color:var(--muted)">Susturuculu, düşük rekoil</td></tr>
+                <tr><td style="color:#fff">AWP</td><td style="color:var(--cs2)">$4.750</td><td>448</td><td>115</td><td>10</td><td style="color:var(--muted)">One-shot sniper, yüksek reward/risk</td></tr>
+                <tr><td style="color:#fff">Desert Eagle</td><td style="color:var(--cs2)">$700</td><td>238</td><td>63</td><td>7</td><td style="color:var(--muted)">Skill tabanlı ekonomi silahı</td></tr>
+                <tr><td style="color:#fff">P250</td><td style="color:var(--cs2)">$300</td><td>91</td><td>38</td><td>13</td><td style="color:var(--muted)">En çok tercih edilen eco pistol</td></tr>
+                <tr><td style="color:#fff">MP9</td><td style="color:var(--cs2)">$1.250</td><td>67</td><td>26</td><td>32</td><td style="color:var(--muted)">Anti-eco SMG, para kazandırır</td></tr>
+                <tr><td style="color:#fff">Molotov / İçten Yanma</td><td style="color:var(--cs2)">$400 / $600</td><td>—</td><td>~40/sn</td><td>—</td><td style="color:var(--muted)">Site kontrol ve push durdurma</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <!-- HARİTALAR -->
+        <div class="card">
+          <div class="card-header"><span class="card-header-icon">🗺️</span><span class="card-header-title">Aktif Duty Haritaları</span></div>
+          <div class="map-list">
+            <div class="map-row"><div class="map-name">Mirage</div><div class="map-meta">Klasik · CT favori<span class="map-badge">AKTIF</span></div></div>
+            <div class="map-row"><div class="map-name">Inferno</div><div class="map-meta">Dar koridorlar · Molotov meta<span class="map-badge">AKTIF</span></div></div>
+            <div class="map-row"><div class="map-name">Dust 2</div><div class="map-meta">En bilinen harita · Long A ikoniktir<span class="map-badge">AKTIF</span></div></div>
+            <div class="map-row"><div class="map-name">Anubis</div><div class="map-meta">CS2 özel · Yeni eklendi<span class="map-badge">AKTIF</span></div></div>
+            <div class="map-row"><div class="map-name">Nuke</div><div class="map-meta">CT avantajlı · Pro meta favorisi<span class="map-badge">AKTIF</span></div></div>
+            <div class="map-row"><div class="map-name">Ancient</div><div class="map-meta">Jungle temalı · Mid kontrol kritik<span class="map-badge">AKTIF</span></div></div>
+            <div class="map-row"><div class="map-name">Vertigo</div><div class="map-meta">Çatı · Dikey oynanış<span class="map-badge">AKTIF</span></div></div>
           </div>
         </div>
       </div>
 
+      <!-- SIDEBAR -->
       <div>
         <div class="card info-card">
           <div class="card-header"><span class="card-header-icon">📋</span><span class="card-header-title">Genel Bilgi</span></div>
@@ -937,12 +609,26 @@
           <div class="info-row"><span class="info-key">Çıkış</span><span class="info-val">21 Eylül 2023</span></div>
           <div class="info-row"><span class="info-key">Platform</span><span class="info-val">Win / macOS / Linux</span></div>
           <div class="info-row"><span class="info-key">Fiyat</span><span class="info-val">Ücretsiz (F2P)</span></div>
+          <div class="info-row"><span class="info-key">Tick Sistemi</span><span class="info-val">Sub-tick (64 → ∞)</span></div>
+          <div class="info-row"><span class="info-key">Oyun Modları</span><span class="info-val">Premier, Matchmaking, Wingman, DM</span></div>
+          <div class="info-row"><span class="info-key">Rating Sistemi</span><span class="info-val">0 – 35.000 Premier puan</span></div>
         </div>
+
+        <div class="card">
+          <div class="card-header"><span class="card-header-icon">📊</span><span class="card-header-title">Premier Rank Dağılımı</span></div>
+          <div class="prog-row"><div class="prog-label" style="color:#7eddff">0 – 5.000</div><div class="prog-bar"><div class="prog-fill" style="width:25%;background:#7eddff"></div></div><div class="prog-num" style="color:#7eddff">~25%</div></div>
+          <div class="prog-row"><div class="prog-label" style="color:#4db8ff">5K – 10K</div><div class="prog-bar"><div class="prog-fill" style="width:35%;background:#4db8ff"></div></div><div class="prog-num" style="color:#4db8ff">~30%</div></div>
+          <div class="prog-row"><div class="prog-label" style="color:#f89820">10K – 20K</div><div class="prog-bar"><div class="prog-fill" style="width:65%;background:#f89820"></div></div><div class="prog-num" style="color:#f89820">~25%</div></div>
+          <div class="prog-row"><div class="prog-label" style="color:#FFD700">20K – 30K</div><div class="prog-bar"><div class="prog-fill" style="width:85%;background:#FFD700"></div></div><div class="prog-num" style="color:#FFD700">~8%</div></div>
+          <div class="prog-row" style="padding-bottom:.8rem"><div class="prog-label" style="color:#ff4655">30K – 35K</div><div class="prog-bar"><div class="prog-fill" style="width:99%;background:#ff4655"></div></div><div class="prog-num" style="color:#ff4655">~2%</div></div>
+        </div>
+
         <div class="card">
           <div class="card-header"><span class="card-header-icon">💡</span><span class="card-header-title">Tüyolar</span></div>
-          <div class="tip-box" style="border-color:var(--cs2)"><strong>Duman Mekaniği:</strong> CS2'de dumanlar gerçek zamanlı ışık hesaplar. Flash atılırsa duman rengi değişir.</div>
-          <div class="tip-box" style="border-color:var(--cs2)"><strong>Counter-Strafing:</strong> Durdurmak için zıt yöne kısaca bas — hız sıfırlanmadan atış doğru olmaz.</div>
-          <div class="tip-box" style="border-color:var(--cs2)"><strong>Para Yönetimi:</strong> Takım ekonomisine göre save veya force buy kararı tüm roundu etkiler.</div>
+          <div class="tip-box" style="border-color:var(--cs2)"><strong>Sub-tick:</strong> CS2 artık sabit 64-tick değil; sunucu olayları gerçek zamanlı interpolasyon ile işler. Peeker's advantage daha belirgin.</div>
+          <div class="tip-box" style="border-color:var(--cs2)"><strong>Duman:</strong> Dumanlar artık gerçek zamanlı ışık hesaplar; flash atıldığında duman rengi değişir ve içinden geçen bullet duman şeklini bozar.</div>
+          <div class="tip-box" style="border-color:var(--cs2)"><strong>Counter-Strafe:</strong> Durdurmak için zıt yöne kısa bas — hız sıfırlanmadan atış isabet etmez. Bunu alışkanlık haline getir.</div>
+          <div class="tip-box" style="border-color:var(--cs2)"><strong>Ekonomi:</strong> Full buy genellikle $5.400–$6.000 gerektirir. Takım ekonomisi bozuksa save veya force buy birlikte karar verin.</div>
         </div>
       </div>
     </div>
@@ -956,12 +642,14 @@
         <div class="game-title" style="color:var(--hl)">HALF-LIFE</div>
         <div class="game-tagline">Valve'ın oyun dünyasını değiştiren efsanevi FPS serisi.<br>Gordon Freeman, Resonance Cascade ve G-Man ile unutulmaz yolculuk.</div>
         <div class="game-meta">
-          <span class="meta-badge">📅 1998–2020</span>
+          <span class="meta-badge">📅 1998 – 2020</span>
           <span class="meta-badge">🖥 PC / VR</span>
           <span class="meta-badge">🧪 Bilim-Kurgu FPS</span>
+          <span class="meta-badge">🏆 50+ GOTY Ödülü</span>
         </div>
       </div>
     </div>
+
     <div class="panel-layout">
       <div>
         <div class="card">
@@ -982,24 +670,83 @@
             </div>
             <div class="thread-item">
               <div class="thread-avatar">VR</div>
-              <div class="thread-content"><div class="thread-title"><span class="tag tag-new">YENİ</span>HL:Alyx VR olmadan oynanabilir mi? Mod rehberi</div><div class="thread-meta">VRsız_Ama_Meraklı · 1 gün önce</div></div>
+              <div class="thread-content"><div class="thread-title"><span class="tag tag-new">YENİ</span>HL:Alyx VR olmadan oynanabilir mi? Novrfixes mod rehberi</div><div class="thread-meta">VRsız_Ama_Meraklı · 1 gün önce</div></div>
               <div class="thread-stats"><div class="thread-count">134</div><div>yanıt</div></div>
             </div>
             <div class="thread-item">
               <div class="thread-avatar">LD</div>
-              <div class="thread-content"><div class="thread-title">G-Man kim? — Lore teorileri ve kanıtlar (spoiler)</div><div class="thread-meta">LoreDetektifi · 3 gün önce</div></div>
+              <div class="thread-content"><div class="thread-title">G-Man kim? — 27 yıllık lore teorileri ve tüm kanıtlar (spoiler)</div><div class="thread-meta">LoreDetektifi · 3 gün önce</div></div>
               <div class="thread-stats"><div class="thread-count">389</div><div>yanıt</div></div>
+            </div>
+            <div class="thread-item">
+              <div class="thread-avatar">MD</div>
+              <div class="thread-content"><div class="thread-title"><span class="tag tag-tip">İPUCU</span>Black Mesa (2020) vs HL1 — hangisini oynamalısın?</div><div class="thread-meta">ModDetay · 2 gün önce</div></div>
+              <div class="thread-stats"><div class="thread-count">78</div><div>yanıt</div></div>
             </div>
           </div>
         </div>
+
+        <!-- OYUNLAR TABLOSU -->
+        <div class="card">
+          <div class="card-header"><span class="card-header-icon">🎮</span><span class="card-header-title">Tüm Half-Life Oyunları</span></div>
+          <div class="table-wrap">
+            <table class="w-table">
+              <thead>
+                <tr><th>OYUN</th><th>YIL</th><th>MOTOR</th><th>SÜRE</th><th>NOT</th></tr>
+              </thead>
+              <tbody>
+                <tr><td style="color:#fff">Half-Life</td><td>1998</td><td>GoldSrc</td><td>~12 sa</td><td style="color:var(--muted)">FPS devrimini başlatan oyun</td></tr>
+                <tr><td style="color:#fff">Opposing Force</td><td>1999</td><td>GoldSrc</td><td>~8 sa</td><td style="color:var(--muted)">Gearbox yapımı; Adrian Shephard odaklı</td></tr>
+                <tr><td style="color:#fff">Blue Shift</td><td>2001</td><td>GoldSrc</td><td>~5 sa</td><td style="color:var(--muted)">Güvenlik görevlisi Barney perspektifi</td></tr>
+                <tr><td style="color:#fff">Half-Life 2</td><td>2004</td><td>Source</td><td>~15 sa</td><td style="color:var(--muted)">Gravity Gun, gelişmiş fizik, Combine</td></tr>
+                <tr><td style="color:#fff">Episode One</td><td>2006</td><td>Source</td><td>~5 sa</td><td style="color:var(--muted)">HL2'nin devamı, Citadel çöküşü</td></tr>
+                <tr><td style="color:#fff">Episode Two</td><td>2007</td><td>Source</td><td>~6 sa</td><td style="color:var(--muted)">White Forest; sonra 13 yıl sessizlik</td></tr>
+                <tr><td style="color:#fff">Half-Life: Alyx</td><td>2020</td><td>Source 2</td><td>~15 sa</td><td style="color:var(--muted)">VR'a özel tam bütçeli; 96/100 Metacritic</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <!-- LORE KARTI -->
+        <div class="card">
+          <div class="card-header"><span class="card-header-icon">📖</span><span class="card-header-title">Evren & Lore</span></div>
+          <div class="section-label">ANA KARAKTERLER</div>
+          <div class="info-row"><span class="info-key">Gordon Freeman</span><span class="info-val">MIT mezunu fizikçi, HEV giyen sessiz kahraman</span></div>
+          <div class="info-row"><span class="info-key">G-Man</span><span class="info-val">Gizemli ajan; zaman dışı hareket eder, kim çalıştırdığı bilinmez</span></div>
+          <div class="info-row"><span class="info-key">Alyx Vance</span><span class="info-val">Black Mesa'dan kaçan mühendis; HL:Alyx'in baş karakteri</span></div>
+          <div class="info-row"><span class="info-key">Eli Vance</span><span class="info-val">Alyx'in babası, Direnişin beyni</span></div>
+          <div class="info-row"><span class="info-key">Vortigaunt</span><span class="info-val">Xen'den gelen enerji varlıkları; başta düşman, sonra müttefik</span></div>
+          <div class="section-label" style="margin-top:.5rem">DÜŞMANLAR</div>
+          <div class="info-row"><span class="info-key">Headcrab</span><span class="info-val">Xen'den gelen parazit; insanları zombie'ye dönüştürür</span></div>
+          <div class="info-row"><span class="info-key">Combine</span><span class="info-val">HL2 antagonistleri; dünyayı 7 saatte fetheden uzaylı imparatorluk</span></div>
+          <div class="info-row"><span class="info-key">Strider</span><span class="info-val">Üç bacaklı dev mecha; şehir savaşlarında kullanılır</span></div>
+        </div>
       </div>
+
       <div>
         <div class="card">
-          <div class="card-header"><span class="card-header-icon">📅</span><span class="card-header-title">Seri Zaman Çizelgesi</span></div>
-          <div class="tl-item"><div class="tl-year">1998</div><div class="tl-dot" style="background:var(--hl)"></div><div class="tl-text"><strong>Half-Life</strong> — Black Mesa olayları. FPS türünü değiştirdi.</div></div>
-          <div class="tl-item"><div class="tl-year">2004</div><div class="tl-dot" style="background:var(--hl)"></div><div class="tl-text"><strong>Half-Life 2</strong> — Source motoru, fizik tabanlı oynanış.</div></div>
-          <div class="tl-item"><div class="tl-year">2007</div><div class="tl-dot" style="background:var(--hl)"></div><div class="tl-text"><strong>Episode Two</strong> — White Forest. Sonra 13 yıl sessizlik.</div></div>
-          <div class="tl-item"><div class="tl-year">2020</div><div class="tl-dot" style="background:var(--hl)"></div><div class="tl-text"><strong>Half-Life: Alyx</strong> — VR'a özel tam bütçeli devam oyunu.</div></div>
+          <div class="card-header"><span class="card-header-icon">📅</span><span class="card-header-title">Kronolojik Zaman Çizelgesi</span></div>
+          <div class="tl-item"><div class="tl-year">1998</div><div class="tl-dot" style="background:var(--hl)"></div><div class="tl-text"><strong>Half-Life</strong> — GoldSrc motoru. Scripted sequences devrimini başlattı.</div></div>
+          <div class="tl-item"><div class="tl-year">1999</div><div class="tl-dot" style="background:var(--hl)"></div><div class="tl-text"><strong>Team Fortress Classic / CS</strong> — HL'ın modlarından doğdu.</div></div>
+          <div class="tl-item"><div class="tl-year">2004</div><div class="tl-dot" style="background:var(--hl)"></div><div class="tl-text"><strong>Half-Life 2</strong> — Source motoru, fizik bazlı oynanış, 96/100 Metacritic.</div></div>
+          <div class="tl-item"><div class="tl-year">2007</div><div class="tl-dot" style="background:var(--hl)"></div><div class="tl-text"><strong>Episode Two</strong> — The Orange Box ile çıktı. Sonra 13 yıl sessizlik.</div></div>
+          <div class="tl-item"><div class="tl-year">2020</div><div class="tl-dot" style="background:var(--hl)"></div><div class="tl-text"><strong>Half-Life: Alyx</strong> — Source 2 + VR. 10 yıl aradan sonra Valve'dan tam oyun.</div></div>
+        </div>
+
+        <div class="card">
+          <div class="card-header"><span class="card-header-icon">🧩</span><span class="card-header-title">Önerilen Mod Listesi</span></div>
+          <div class="info-row"><span class="info-key">Black Mesa</span><span class="info-val">HL1'in tam remake'i (Steam'de)</span></div>
+          <div class="info-row"><span class="info-key">Entropy : Zero 2</span><span class="info-val">Metrocop perspektifli tam boyutlu mod</span></div>
+          <div class="info-row"><span class="info-key">Minerva</span><span class="info-val">HL2 mod klasiği; Valve onu işe aldı</span></div>
+          <div class="info-row"><span class="info-key">Research and Development</span><span class="info-val">Silahsız bulmaca odaklı HL2 modu</span></div>
+          <div class="info-row"><span class="info-key">Transmissions: Element 120</span><span class="info-val">Kısa ama çok kaliteli atmosfer modu</span></div>
+        </div>
+
+        <div class="card">
+          <div class="card-header"><span class="card-header-icon">💡</span><span class="card-header-title">Bilinmeyenler</span></div>
+          <div class="tip-box" style="border-color:var(--hl)"><strong>G-Man Teorisi:</strong> G-Man'in bir "zaman dışı" varlık ya da farklı bir alien fraksiyonun ajanı olduğu düşünülüyor. Alyx'te yeni ipuçları var.</div>
+          <div class="tip-box" style="border-color:var(--hl)"><strong>HL3 ipuçları:</strong> Valve çalışanlarının LinkedIn'lerinde "narrative project" kayıtları görüldü — kesin değil ama topluluk heyecanlı.</div>
+          <div class="tip-box" style="border-color:var(--hl)"><strong>Başlangıç için:</strong> HL1 yerine önce Black Mesa oyna. Grafik ve kalite farkı ciddi; ardından HL2 + episodlar mantıklı bir sıra.</div>
         </div>
       </div>
     </div>
@@ -1011,14 +758,16 @@
       <div class="game-icon" style="background:rgba(255,215,0,.1);border:1px solid rgba(255,215,0,.3)">🏅</div>
       <div>
         <div class="game-title" style="color:var(--csgo)">COUNTER-STRIKE: GLOBAL OFFENSIVE</div>
-        <div class="game-tagline">2012–2023 yılları arasında aktif olan CS serisinin en popüler halkası.</div>
+        <div class="game-tagline">2012–2023 yılları arasında aktif olan CS serisinin altın çağı.<br>Tüm CS2 skinleri bu dönemden devredildi.</div>
         <div class="game-meta">
-          <span class="meta-badge">📅 2012–2023</span>
+          <span class="meta-badge">📅 2012 – 2023</span>
           <span class="meta-badge">🖥 PC</span>
           <span class="meta-badge">🏆 CS2'ye Geçiş</span>
+          <span class="meta-badge">💰 $35M+ toplam Major ödülü</span>
         </div>
       </div>
     </div>
+
     <div class="panel-layout">
       <div>
         <div class="card">
@@ -1034,26 +783,80 @@
           <div class="thread-list" id="threads-csgo">
             <div class="thread-item">
               <div class="thread-avatar">SI</div>
-              <div class="thread-content"><div class="thread-title"><span class="tag tag-hot">HOT</span>CS:GO skinlerim CS2'de nasıl görünüyor? Karşılaştırma</div><div class="thread-meta">SkinInvestor · 2 saat önce</div></div>
+              <div class="thread-content"><div class="thread-title"><span class="tag tag-hot">HOT</span>CS:GO skinlerim CS2'de nasıl görünüyor? Karşılaştırma thread</div><div class="thread-meta">SkinInvestor · 2 saat önce</div></div>
               <div class="thread-stats"><div class="thread-count">198</div><div>yanıt</div></div>
             </div>
             <div class="thread-item">
               <div class="thread-avatar">TM</div>
-              <div class="thread-content"><div class="thread-title"><span class="tag tag-pin">SABİT</span>CS:GO tarihi — Tüm major sonuçları ve istatistikler</div><div class="thread-meta">TarihçiMod · Sabitlendi</div></div>
+              <div class="thread-content"><div class="thread-title"><span class="tag tag-pin">SABİT</span>CS:GO tarihi — Tüm major sonuçları ve istatistikler 2013–2023</div><div class="thread-meta">TarihçiMod · Sabitlendi</div></div>
               <div class="thread-stats"><div class="thread-count">777</div><div>yanıt</div></div>
+            </div>
+            <div class="thread-item">
+              <div class="thread-avatar">NK</div>
+              <div class="thread-content"><div class="thread-title">CS:GO'da oynamaya değer mi hâlâ? Durumu tartışalım</div><div class="thread-meta">NostaljikKlasik · 1 gün önce</div></div>
+              <div class="thread-stats"><div class="thread-count">211</div><div>yanıt</div></div>
             </div>
           </div>
         </div>
+
+        <!-- MAJOR TARİHİ -->
+        <div class="card">
+          <div class="card-header"><span class="card-header-icon">🏆</span><span class="card-header-title">CS:GO Major Şampiyonları (Seçmeler)</span></div>
+          <div class="table-wrap">
+            <table class="w-table">
+              <thead>
+                <tr><th>YIL</th><th>MAJOR</th><th>ŞAMPIYON</th><th>İKİNCİ</th><th>ÖDÜL</th></tr>
+              </thead>
+              <tbody>
+                <tr><td>2013</td><td style="color:var(--text)">EMS One Katowice</td><td style="color:#FFD700">Virtus.pro</td><td style="color:var(--muted)">NiP</td><td>$100K</td></tr>
+                <tr><td>2014</td><td style="color:var(--text)">ESL One Cologne</td><td style="color:#FFD700">Fnatic</td><td style="color:var(--muted)">NiP</td><td>$250K</td></tr>
+                <tr><td>2016</td><td style="color:var(--text)">MLG Columbus</td><td style="color:#FFD700">Luminosity</td><td style="color:var(--muted)">Natus Vincere</td><td>$500K</td></tr>
+                <tr><td>2018</td><td style="color:var(--text)">FACEIT London</td><td style="color:#FFD700">Astralis</td><td style="color:var(--muted)">Natus Vincere</td><td>$1M</td></tr>
+                <tr><td>2021</td><td style="color:var(--text)">PGL Stockholm</td><td style="color:#FFD700">Natus Vincere</td><td style="color:var(--muted)">G2 Esports</td><td>$1M</td></tr>
+                <tr><td>2023</td><td style="color:var(--text)">PGL Paris (son CS:GO)</td><td style="color:#FFD700">Vitality</td><td style="color:var(--muted)">Heroic</td><td>$1.25M</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <!-- EFSANEVI OYUNCULAR -->
+        <div class="card">
+          <div class="card-header"><span class="card-header-icon">⭐</span><span class="card-header-title">Efsanevi Pro Oyuncular</span></div>
+          <div class="info-row"><span class="info-key">s1mple (UA)</span><span class="info-val">Tüm zamanların en iyi oyuncusu; 4x HLTV #1</span></div>
+          <div class="info-row"><span class="info-key">ZywOo (FR)</span><span class="info-val">Vitality'nin motoru; 2019–2021 HLTV #1</span></div>
+          <div class="info-row"><span class="info-key">NiKo (BA)</span><span class="info-val">Mechanical skill kralı; rifling ikonlaşmış</span></div>
+          <div class="info-row"><span class="info-key">device (DK)</span><span class="info-val">Astralis dönemi AWPer'ı; 4 Major şampiyonu</span></div>
+          <div class="info-row"><span class="info-key">coldzera (BR)</span><span class="info-val">2015–2016 en dominan oyuncu; 2x HLTV #1</span></div>
+          <div class="info-row"><span class="info-key">GeT_RiGhT (SE)</span><span class="info-val">NiP efsanesi; 2012–2014 dönemin goldenboy'u</span></div>
+        </div>
       </div>
+
       <div>
         <div class="card">
-          <div class="card-header"><span class="card-header-icon">📊</span><span class="card-header-title">Rank Sistemi</span></div>
+          <div class="card-header"><span class="card-header-icon">📊</span><span class="card-header-title">CS:GO Rank Sistemi</span></div>
           <div class="prog-row"><div class="prog-label" style="color:#aaa">Silver I–IV</div><div class="prog-bar"><div class="prog-fill" style="width:15%;background:#888"></div></div><div class="prog-num" style="color:#888">~30%</div></div>
           <div class="prog-row"><div class="prog-label" style="color:#aaa">Gold Nova</div><div class="prog-bar"><div class="prog-fill" style="width:45%;background:#4db8ff"></div></div><div class="prog-num" style="color:#4db8ff">~25%</div></div>
           <div class="prog-row"><div class="prog-label" style="color:#7eddff">MG / MGE</div><div class="prog-bar"><div class="prog-fill" style="width:65%;background:#7eddff"></div></div><div class="prog-num" style="color:#7eddff">~10%</div></div>
           <div class="prog-row"><div class="prog-label" style="color:#f89820">DMG / LE</div><div class="prog-bar"><div class="prog-fill" style="width:80%;background:#f89820"></div></div><div class="prog-num" style="color:#f89820">~6%</div></div>
           <div class="prog-row"><div class="prog-label" style="color:#FFD700">LEM / SMFC</div><div class="prog-bar"><div class="prog-fill" style="width:90%;background:#FFD700"></div></div><div class="prog-num" style="color:#FFD700">~3%</div></div>
           <div class="prog-row" style="padding-bottom:.8rem"><div class="prog-label" style="color:#ff4655">Global Elite</div><div class="prog-bar"><div class="prog-fill" style="width:99%;background:#ff4655"></div></div><div class="prog-num" style="color:#ff4655">~1%</div></div>
+        </div>
+
+        <div class="card">
+          <div class="card-header"><span class="card-header-icon">💰</span><span class="card-header-title">CS:GO Skin Ekonomisi</span></div>
+          <div class="info-row"><span class="info-key">İlk Kasa</span><span class="info-val">Weapons Case (2013)</span></div>
+          <div class="info-row"><span class="info-key">En Pahalı Skin</span><span class="info-val">AK-47 Gold Arabesque (~$1.5M)</span></div>
+          <div class="info-row"><span class="info-key">Toplam Kasa</span><span class="info-val">100+ farklı kasa</span></div>
+          <div class="info-row"><span class="info-key">Anahtar Fiyatı</span><span class="info-val">$2.49 / Steam'de</span></div>
+          <div class="info-row"><span class="info-key">CS2'ye Geçiş</span><span class="info-val">Tüm skinler otomatik aktarıldı</span></div>
+          <div class="info-row"><span class="info-key">3. Parti Market</span><span class="info-val">CS.Money, Buff163, Skinport</span></div>
+        </div>
+
+        <div class="card">
+          <div class="card-header"><span class="card-header-icon">💡</span><span class="card-header-title">CS:GO'dan CS2'ye Farklar</span></div>
+          <div class="tip-box" style="border-color:var(--csgo)"><strong>Tick Rate:</strong> CS:GO 64-tick resmi sunucu kullanırken CS2 sub-tick sistemiyle bu sınırı kaldırdı.</div>
+          <div class="tip-box" style="border-color:var(--csgo)"><strong>Dumanlar:</strong> CS:GO'da dumanlar statik spriteydi. CS2'de tamamen volumetrik ve etkileşimli.</div>
+          <div class="tip-box" style="border-color:var(--csgo)"><strong>Skinler:</strong> CS:GO'daki tüm skinler CS2'ye aktarıldı ancak Source 2'deki materyal sistemi bazı skinlerin görünümünü değiştirdi.</div>
         </div>
       </div>
     </div>
@@ -1065,14 +868,16 @@
       <div class="game-icon" style="background:rgba(110,168,50,.1);border:1px solid rgba(110,168,50,.3)">⛏️</div>
       <div>
         <div class="game-title" style="color:var(--mc)">MINECRAFT</div>
-        <div class="game-tagline">Mojang'ın sonsuz dünyalar sunan sandbox yapı oyunu.<br>300+ milyon kopya ile tüm zamanların en çok satan oyunu.</div>
+        <div class="game-tagline">Mojang'ın sonsuz dünyalar sunan sandbox yapı oyunu.<br>300+ milyon kopya ile tüm zamanların en çok satan video oyunu.</div>
         <div class="game-meta">
-          <span class="meta-badge">📅 2011</span>
+          <span class="meta-badge">📅 2011 (Tam Sürüm)</span>
           <span class="meta-badge">🖥 PC / Konsol / Mobil</span>
-          <span class="meta-badge">💎 Sandbox</span>
+          <span class="meta-badge">💎 Sandbox / Survival</span>
+          <span class="meta-badge">👶 Java + Bedrock sürümleri</span>
         </div>
       </div>
     </div>
+
     <div class="panel-layout">
       <div>
         <div class="card">
@@ -1088,28 +893,85 @@
           <div class="thread-list" id="threads-mc">
             <div class="thread-item">
               <div class="thread-avatar">BM</div>
-              <div class="thread-content"><div class="thread-title"><span class="tag tag-new">YENİ</span>1.21 Trial Chambers — yeni zindanlar rehberi</div><div class="thread-meta">BuildMaster_TR · 4 saat önce</div></div>
+              <div class="thread-content"><div class="thread-title"><span class="tag tag-new">YENİ</span>1.21 Tricky Trials — Trial Chambers tam rehberi</div><div class="thread-meta">BuildMaster_TR · 4 saat önce</div></div>
               <div class="thread-stats"><div class="thread-count">156</div><div>yanıt</div></div>
             </div>
             <div class="thread-item">
               <div class="thread-avatar">MA</div>
-              <div class="thread-content"><div class="thread-title"><span class="tag tag-tip">İPUCU</span>En iyi mod paketleri — 2025 güncel listesi</div><div class="thread-meta">ModcuAhmet · 2 gün önce</div></div>
+              <div class="thread-content"><div class="thread-title"><span class="tag tag-tip">İPUCU</span>En iyi mod paketleri — 2025 güncel liste (Forge & Fabric)</div><div class="thread-meta">ModcuAhmet · 2 gün önce</div></div>
               <div class="thread-stats"><div class="thread-count">312</div><div>yanıt</div></div>
             </div>
             <div class="thread-item">
               <div class="thread-avatar">FK</div>
-              <div class="thread-content"><div class="thread-title">XP farm rehberi — saatte 30 level nasıl alınır?</div><div class="thread-meta">FarmKing · 1 gün önce</div></div>
+              <div class="thread-content"><div class="thread-title">AFK XP farm rehberi — saatte 30 level, bedrock uyumlu</div><div class="thread-meta">FarmKing · 1 gün önce</div></div>
               <div class="thread-stats"><div class="thread-count">89</div><div>yanıt</div></div>
+            </div>
+            <div class="thread-item">
+              <div class="thread-avatar">RD</div>
+              <div class="thread-content"><div class="thread-title"><span class="tag tag-hot">HOT</span>Redstone mega proje — otomatik çiftlik şehri paylaşım thread</div><div class="thread-meta">RedstoneDeha · 8 saat önce</div></div>
+              <div class="thread-stats"><div class="thread-count">203</div><div>yanıt</div></div>
             </div>
           </div>
         </div>
+
+        <!-- GÜNCEL SÜRÜM BİLGİSİ -->
+        <div class="card">
+          <div class="card-header"><span class="card-header-icon">📦</span><span class="card-header-title">Güncelleme Tarihçesi (Seçmeler)</span></div>
+          <div class="table-wrap">
+            <table class="w-table">
+              <thead>
+                <tr><th>SÜRÜM</th><th>İSİM</th><th>YIL</th><th>ÖNE ÇIKAN</th></tr>
+              </thead>
+              <tbody>
+                <tr><td style="color:var(--mc)">1.13</td><td style="color:#fff">Update Aquatic</td><td>2018</td><td style="color:var(--muted)">Okyanus tamamen yeniden yapıldı</td></tr>
+                <tr><td style="color:var(--mc)">1.16</td><td style="color:#fff">Nether Update</td><td>2020</td><td style="color:var(--muted)">Netherite, yeni Nether biyomları</td></tr>
+                <tr><td style="color:var(--mc)">1.17/18</td><td style="color:#fff">Caves & Cliffs</td><td>2021</td><td style="color:var(--muted)">Yeni mağara sistemi, y=-64'e kadar</td></tr>
+                <tr><td style="color:var(--mc)">1.19</td><td style="color:#fff">The Wild Update</td><td>2022</td><td style="color:var(--muted)">Mangrove, Deep Dark, Warden</td></tr>
+                <tr><td style="color:var(--mc)">1.20</td><td style="color:#fff">Trails & Tales</td><td>2023</td><td style="color:var(--muted)">Bamboo, Sniffer, Cherry Grove</td></tr>
+                <tr><td style="color:var(--mc)">1.21</td><td style="color:#fff">Tricky Trials</td><td>2024</td><td style="color:var(--muted)">Trial Chambers, Breeze mob, Mace silahı</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <!-- REDSTONE -->
+        <div class="card">
+          <div class="card-header"><span class="card-header-icon">⚡</span><span class="card-header-title">Redstone Temel Kavramları</span></div>
+          <div class="info-row"><span class="info-key">Redstone Dust</span><span class="info-val">Sinyal iletişim kablosu; max 15 blok</span></div>
+          <div class="info-row"><span class="info-key">Repeater</span><span class="info-val">Sinyali tekrar güçlendirir; gecikme ayarlanabilir</span></div>
+          <div class="info-row"><span class="info-key">Comparator</span><span class="info-val">Sinyal karşılaştırır; envanter sayacı olarak kullanılır</span></div>
+          <div class="info-row"><span class="info-key">Piston / Sticky</span><span class="info-val">Blokları iter / geri çeker</span></div>
+          <div class="info-row"><span class="info-key">Observer</span><span class="info-val">Blok değişimini algılar; otomatik farm için şart</span></div>
+          <div class="info-row"><span class="info-key">Hopper</span><span class="info-val">Eşya taşır; sorter ve depo sistemlerinin temeli</span></div>
+        </div>
       </div>
+
       <div>
         <div class="card">
+          <div class="card-header"><span class="card-header-icon">📋</span><span class="card-header-title">Java vs Bedrock</span></div>
+          <div class="info-row"><span class="info-key">Java</span><span class="info-val">PC; modlama için ideal, özel sunucular</span></div>
+          <div class="info-row"><span class="info-key">Bedrock</span><span class="info-val">Konsol / Mobil / Win10; cross-play destekli</span></div>
+          <div class="info-row"><span class="info-key">Fiyat (Java)</span><span class="info-val">~€29.99 tek seferlik</span></div>
+          <div class="info-row"><span class="info-key">Fiyat (Bedrock)</span><span class="info-val">~€23.99 + Marketplace içeriği</span></div>
+          <div class="info-row"><span class="info-key">Redstone Farkı</span><span class="info-val">Java 0-tick, Bedrock bazı mekanikler farklı</span></div>
+        </div>
+
+        <div class="card">
+          <div class="card-header"><span class="card-header-icon">🗡️</span><span class="card-header-title">Malzeme Hiyerarşisi</span></div>
+          <div class="prog-row"><div class="prog-label" style="color:#aaa">Tahta</div><div class="prog-bar"><div class="prog-fill" style="width:10%;background:#8B6914"></div></div><div class="prog-num" style="color:#aaa">Lv.1</div></div>
+          <div class="prog-row"><div class="prog-label" style="color:#aaa">Taş</div><div class="prog-bar"><div class="prog-fill" style="width:22%;background:#999"></div></div><div class="prog-num" style="color:#aaa">Lv.2</div></div>
+          <div class="prog-row"><div class="prog-label" style="color:#f89820">Demir</div><div class="prog-bar"><div class="prog-fill" style="width:45%;background:#d4c1a1"></div></div><div class="prog-num" style="color:#f89820">Lv.3</div></div>
+          <div class="prog-row"><div class="prog-label" style="color:#FFD700">Altın</div><div class="prog-bar"><div class="prog-fill" style="width:38%;background:#FFD700"></div></div><div class="prog-num" style="color:#FFD700">Lv.4</div></div>
+          <div class="prog-row"><div class="prog-label" style="color:#4db8ff">Elmas</div><div class="prog-bar"><div class="prog-fill" style="width:85%;background:#4db8ff"></div></div><div class="prog-num" style="color:#4db8ff">Lv.5</div></div>
+          <div class="prog-row" style="padding-bottom:.8rem"><div class="prog-label" style="color:#a855f7">Netherite</div><div class="prog-bar"><div class="prog-fill" style="width:99%;background:#a855f7"></div></div><div class="prog-num" style="color:#a855f7">Lv.6</div></div>
+        </div>
+
+        <div class="card">
           <div class="card-header"><span class="card-header-icon">💡</span><span class="card-header-title">Survival Rehberi</span></div>
-          <div class="tip-box" style="border-color:var(--mc)"><strong>İlk gece:</strong> Hemen ağaç kes → Crafting table → Tahta alet → Barınak. Güneş batmadan!</div>
-          <div class="tip-box" style="border-color:var(--mc)"><strong>Elmas:</strong> Y=-58 ile Y=-64 arası en yoğun elmas katmanı. Strip mining en verimli.</div>
-          <div class="tip-box" style="border-color:var(--mc)"><strong>Netherite:</strong> Ancient Debris → Netherite Scrap → 4 adet = 1 ingot.</div>
+          <div class="tip-box" style="border-color:var(--mc)"><strong>İlk gece:</strong> Hemen ağaç kes → Crafting table → Tahta alet → Barınak. Güneş batmadan hazır ol!</div>
+          <div class="tip-box" style="border-color:var(--mc)"><strong>Elmas:</strong> Y=-58 ile Y=-64 arası en yoğun elmas katmanı. Torch mining en verimli yöntem.</div>
+          <div class="tip-box" style="border-color:var(--mc)"><strong>Netherite:</strong> Ancient Debris Nether'da Y=15 civarında bulunur. 4 Scrap + 4 Gold Ingot = 1 Netherite Ingot.</div>
+          <div class="tip-box" style="border-color:var(--mc)"><strong>Enchanting:</strong> Shelfleri 15 blok çevrele, Lapis Lazuli hazırla. En iyi enchant için önce kitap yap, sonra birleştir.</div>
         </div>
       </div>
     </div>
@@ -1121,14 +983,17 @@
       <div class="game-icon" style="background:rgba(255,70,85,.1);border:1px solid rgba(255,70,85,.3)">⚡</div>
       <div>
         <div class="game-title" style="color:var(--val)">VALORANT</div>
-        <div class="game-tagline">Riot Games'in agent yetenekleriyle zenginleştirdiği taktiksel FPS.<br>2020'den bu yana rekabetçi e-spor sahnesi.</div>
+        <div class="game-tagline">Riot Games'in agent yetenekleriyle zenginleştirdiği taktiksel FPS.<br>2020'den bu yana aktif; VCT ile büyüyen e-spor ekosistemi.</div>
         <div class="game-meta">
           <span class="meta-badge">📅 2020</span>
-          <span class="meta-badge">🖥 PC</span>
+          <span class="meta-badge">🖥 PC (Riot Vanguard gerekli)</span>
           <span class="meta-badge">🆓 Ücretsiz</span>
+          <span class="meta-badge">🦸 25+ Agent</span>
+          <span class="meta-badge">🗺️ 11 Harita</span>
         </div>
       </div>
     </div>
+
     <div class="panel-layout">
       <div>
         <div class="card">
@@ -1144,185 +1009,119 @@
           <div class="thread-list" id="threads-val">
             <div class="thread-item">
               <div class="thread-avatar">MA</div>
-              <div class="thread-content"><div class="thread-title"><span class="tag tag-hot">HOT</span>Episode 9 meta — hangi agentlar OP?</div><div class="thread-meta">MetaAnalist · 1 saat önce</div></div>
+              <div class="thread-content"><div class="thread-title"><span class="tag tag-hot">HOT</span>Episode 9 Act 3 meta — hangi agentlar OP, tier list tartışması</div><div class="thread-meta">MetaAnalist · 1 saat önce</div></div>
               <div class="thread-stats"><div class="thread-count">341</div><div>yanıt</div></div>
             </div>
             <div class="thread-item">
               <div class="thread-avatar">AT</div>
-              <div class="thread-content"><div class="thread-title"><span class="tag tag-tip">İPUCU</span>Aim lab ile 30 günde nasıl gelişilir? Rehber</div><div class="thread-meta">AimTrainer_TR · 8 saat önce</div></div>
+              <div class="thread-content"><div class="thread-title"><span class="tag tag-tip">İPUCU</span>Aim lab ile 30 günde rank nasıl atlanır? Detaylı rehber</div><div class="thread-meta">AimTrainer_TR · 8 saat önce</div></div>
               <div class="thread-stats"><div class="thread-count">204</div><div>yanıt</div></div>
             </div>
             <div class="thread-item">
               <div class="thread-avatar">MG</div>
-              <div class="thread-content"><div class="thread-title">Sunset haritası — site kontrolü ve callout listesi</div><div class="thread-meta">MapGuru · 3 gün önce</div></div>
+              <div class="thread-content"><div class="thread-title">Sunset haritası — tüm callout listesi ve site kontrol stratejileri</div><div class="thread-meta">MapGuru · 3 gün önce</div></div>
               <div class="thread-stats"><div class="thread-count">97</div><div>yanıt</div></div>
+            </div>
+            <div class="thread-item">
+              <div class="thread-avatar">SK</div>
+              <div class="thread-content"><div class="thread-title"><span class="tag tag-new">YENİ</span>Yeni agent "Tejo" kit analizi — broken mi?</div><div class="thread-meta">SkilledKid · 5 saat önce</div></div>
+              <div class="thread-stats"><div class="thread-count">128</div><div>yanıt</div></div>
             </div>
           </div>
         </div>
+
+        <!-- AGENT DETAYLI LİSTE -->
+        <div class="card">
+          <div class="card-header"><span class="card-header-icon">🦸</span><span class="card-header-title">Agent Rehberi — Tüm Sınıflar</span></div>
+          <div class="agent-grid">
+            <div class="agent-card" style="border-color:rgba(255,70,85,.3)">
+              <div class="agent-role" style="color:var(--val)">⚔️ Duelist</div>
+              <div class="agent-name">Jett · Reyna · Neon · Iso · Phoenix · Yoru · Waylay</div>
+              <div class="agent-desc">Frag almanın birincil sorumluluğu bunlarda. Self-sufficient araçlarla öne gidip öldürür, kendi kendine kaçabilirler. Entry fraggers.</div>
+            </div>
+            <div class="agent-card" style="border-color:rgba(27,140,227,.3)">
+              <div class="agent-role" style="color:var(--hl)">🔍 Initiator</div>
+              <div class="agent-name">Sova · Breach · KAY/O · Fade · Gekko · Skye · Tejo</div>
+              <div class="agent-desc">Bilgi toplayıp düşmanı hazırlarlar. Flash, stun, recon dart gibi araçlarla takım için "açarlar". Pro meta'da en değerli sınıf.</div>
+            </div>
+            <div class="agent-card" style="border-color:rgba(110,168,50,.3)">
+              <div class="agent-role" style="color:var(--mc)">🛡️ Sentinel</div>
+              <div class="agent-name">Killjoy · Cypher · Sage · Chamber · Deadlock · Vyse</div>
+              <div class="agent-desc">Savunma ve flank koruması yaparlar. Tripwire, turret, cam gibi gadget'larla haritayı kontrol altında tutarlar.</div>
+            </div>
+            <div class="agent-card" style="border-color:rgba(168,85,247,.3)">
+              <div class="agent-role" style="color:#a855f7">💨 Controller</div>
+              <div class="agent-name">Omen · Brimstone · Viper · Astra · Harbor · Clove</div>
+              <div class="agent-desc">Duman ile alan kontrolü yaparlar. Bombsite yürüyüşleri için şart. Viper meta'da hâlâ çok güçlü.</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- SİLAH EKONOMİSİ -->
+        <div class="card">
+          <div class="card-header"><span class="card-header-icon">💰</span><span class="card-header-title">Silah Ekonomisi Rehberi</span></div>
+          <div class="table-wrap">
+            <table class="w-table">
+              <thead>
+                <tr><th>SİLAH</th><th>FİYAT</th><th>TÜR</th><th>AÇIKLAMA</th></tr>
+              </thead>
+              <tbody>
+                <tr><td style="color:#fff">Vandal</td><td style="color:var(--val)">$2.900</td><td>Rifle</td><td style="color:var(--muted)">AK-47 muadili; kafa = one-tap, her menzil</td></tr>
+                <tr><td style="color:#fff">Phantom</td><td style="color:var(--val)">$2.900</td><td>Rifle</td><td style="color:var(--muted)">Susturuculu; yakın-orta mesafe daha iyi</td></tr>
+                <tr><td style="color:#fff">Operator</td><td style="color:var(--val)">$4.700</td><td>Sniper</td><td style="color:var(--muted)">Tek atış öldürür; yüksek skill tavan</td></tr>
+                <tr><td style="color:#fff">Spectre</td><td style="color:var(--val)">$1.600</td><td>SMG</td><td style="color:var(--muted)">Ekonomi silahı; yakın mesafede yıkıcı</td></tr>
+                <tr><td style="color:#fff">Sheriff</td><td style="color:var(--val)">$800</td><td>Pistol</td><td style="color:var(--muted)">Pistol raundu kariyer silahı; headshot = ölüm</td></tr>
+                <tr><td style="color:#fff">Classic</td><td style="color:var(--val)">Ücretsiz</td><td>Pistol</td><td style="color:var(--muted)">Varsayılan; sağ tık burst ateş gizli güçtür</td></tr>
+                <tr><td style="color:#fff">Odin</td><td style="color:var(--val)">$3.200</td><td>LMG</td><td style="color:var(--muted)">Spin-up ile güçlü; gürültülü ve yavaş</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
       </div>
+
       <div>
         <div class="card">
-          <div class="card-header"><span class="card-header-icon">🦸</span><span class="card-header-title">Agent Sınıfları</span></div>
-          <div class="info-row"><span class="info-key">🗡️ Duelist</span><span class="info-val">Frag al, saldır</span></div>
-          <div class="info-row"><span class="info-key">🔍 Initiator</span><span class="info-val">Bilgi topla, aç</span></div>
-          <div class="info-row"><span class="info-key">🛡️ Sentinel</span><span class="info-val">Savun, flank durdur</span></div>
-          <div class="info-row"><span class="info-key">💨 Controller</span><span class="info-val">Alan kontrolü, duman</span></div>
+          <div class="card-header"><span class="card-header-icon">📊</span><span class="card-header-title">Rank Sistemi</span></div>
+          <div class="prog-row"><div class="prog-label" style="color:#888">Iron</div><div class="prog-bar"><div class="prog-fill" style="width:10%;background:#888"></div></div><div class="prog-num" style="color:#888">~10%</div></div>
+          <div class="prog-row"><div class="prog-label" style="color:#cd7f32">Bronze</div><div class="prog-bar"><div class="prog-fill" style="width:25%;background:#cd7f32"></div></div><div class="prog-num" style="color:#cd7f32">~20%</div></div>
+          <div class="prog-row"><div class="prog-label" style="color:#aaa">Silver</div><div class="prog-bar"><div class="prog-fill" style="width:45%;background:#aaa"></div></div><div class="prog-num" style="color:#aaa">~22%</div></div>
+          <div class="prog-row"><div class="prog-label" style="color:#FFD700">Gold</div><div class="prog-bar"><div class="prog-fill" style="width:62%;background:#FFD700"></div></div><div class="prog-num" style="color:#FFD700">~18%</div></div>
+          <div class="prog-row"><div class="prog-label" style="color:#4db8ff">Platinum</div><div class="prog-bar"><div class="prog-fill" style="width:75%;background:#4db8ff"></div></div><div class="prog-num" style="color:#4db8ff">~12%</div></div>
+          <div class="prog-row"><div class="prog-label" style="color:#00b4d8">Diamond</div><div class="prog-bar"><div class="prog-fill" style="width:85%;background:#00b4d8"></div></div><div class="prog-num" style="color:#00b4d8">~8%</div></div>
+          <div class="prog-row"><div class="prog-label" style="color:#ff4655">Ascendant</div><div class="prog-bar"><div class="prog-fill" style="width:92%;background:#ff4655"></div></div><div class="prog-num" style="color:#ff4655">~5%</div></div>
+          <div class="prog-row"><div class="prog-label" style="color:#f89820">Immortal</div><div class="prog-bar"><div class="prog-fill" style="width:97%;background:#f89820"></div></div><div class="prog-num" style="color:#f89820">~2%</div></div>
+          <div class="prog-row" style="padding-bottom:.8rem"><div class="prog-label" style="color:#a855f7">Radiant</div><div class="prog-bar"><div class="prog-fill" style="width:99.5%;background:#a855f7"></div></div><div class="prog-num" style="color:#a855f7">~500</div></div>
         </div>
+
+        <div class="card">
+          <div class="card-header"><span class="card-header-icon">🗺️</span><span class="card-header-title">Aktif Haritalar</span></div>
+          <div class="map-list">
+            <div class="map-row"><div class="map-name">Bind</div><div class="map-meta">Teleport mekanikli<span class="map-badge">AKTIF</span></div></div>
+            <div class="map-row"><div class="map-name">Haven</div><div class="map-meta">3 bombsite (A, B, C)<span class="map-badge">AKTIF</span></div></div>
+            <div class="map-row"><div class="map-name">Ascent</div><div class="map-meta">Kapatılabilir kapılar<span class="map-badge">AKTIF</span></div></div>
+            <div class="map-row"><div class="map-name">Split</div><div class="map-meta">Dikey geçişler<span class="map-badge">AKTIF</span></div></div>
+            <div class="map-row"><div class="map-name">Icebox</div><div class="map-meta">Kablolu geçişler<span class="map-badge">AKTIF</span></div></div>
+            <div class="map-row"><div class="map-name">Pearl</div><div class="map-meta">Su altı şehri<span class="map-badge">AKTIF</span></div></div>
+            <div class="map-row"><div class="map-name">Sunset</div><div class="map-meta">Los Angeles temalı<span class="map-badge">AKTIF</span></div></div>
+          </div>
+        </div>
+
         <div class="card">
           <div class="card-header"><span class="card-header-icon">💡</span><span class="card-header-title">Tüyolar</span></div>
-          <div class="tip-box" style="border-color:var(--val)"><strong>Crosshair:</strong> Her zaman kafa hizasında. Köşe dönerken kapı kenarında hazırda beklet.</div>
-          <div class="tip-box" style="border-color:var(--val)"><strong>Economy:</strong> Takım arkadaşın parası yoksa sen de save et. Yalnız eco round kazanamazsın.</div>
+          <div class="tip-box" style="border-color:var(--val)"><strong>Crosshair:</strong> Her zaman kafa hizasında. Köşe dönerken kapı kenarında hazırda beklet — "pre-aim".</div>
+          <div class="tip-box" style="border-color:var(--val)"><strong>Economy:</strong> Takım arkadaşın parası yoksa sen de save et. Yalnız force buy ile round kazanamazsın.</div>
+          <div class="tip-box" style="border-color:var(--val)"><strong>Vandal vs Phantom:</strong> Uzun mesafe (Haven A, Bind B) → Vandal. Kısa-orta (Split, Icebox) → Phantom tercih edilebilir.</div>
+          <div class="tip-box" style="border-color:var(--val)"><strong>Duyu:</strong> Minimap ve footstep sesleri kritik. Kulaklık + ses ayarı düşük müzik, yüksek efekt şeklinde yapılandır.</div>
         </div>
       </div>
     </div>
   </div>
 
-  <!-- ═══ TURNUVALAR ═══ -->
-  <div class="game-panel" id="panel-tourn">
-
-    <!-- IEM Köln 2025 — SONA ERDİ -->
-    <div class="tourn-card cs2">
-      <div class="tourn-header">
-        <div class="tourn-icon">🏆</div>
-        <div>
-          <div class="tourn-name">IEM KÖLN 2025</div>
-          <div class="tourn-sub">ESL Intel Extreme Masters · Lanxess Arena, Köln, Almanya</div>
-          <div class="tourn-badges">
-            <span class="tourn-badge badge-ended">✓ Sona Erdi</span>
-            <span class="tourn-badge badge-game-cs2">CS2</span>
-            <span class="tourn-badge badge-prize">$1.000.000 Prize Pool</span>
-          </div>
-        </div>
-      </div>
-      <div class="tourn-body">
-        <!-- Winner box -->
-        <div class="winner-box">
-          <div class="winner-trophy">🥇</div>
-          <div>
-            <div class="winner-label">Şampiyon</div>
-            <div class="winner-name">Team Vitality</div>
-          </div>
-        </div>
-        <div class="tourn-info-grid" style="margin-bottom:1rem">
-          <div class="tourn-info-box">
-            <div class="tib-label">Tarih</div>
-            <div class="tib-val" style="font-size:.72rem">17 Tem – 27 Tem 2025</div>
-          </div>
-          <div class="tourn-info-box">
-            <div class="tib-label">Format</div>
-            <div class="tib-val" style="font-size:.72rem">24 Takım · GSL + Playoff</div>
-          </div>
-          <div class="tourn-info-box">
-            <div class="tib-label">Lokasyon</div>
-            <div class="tib-val" style="font-size:.72rem">Köln, Almanya 🇩🇪</div>
-          </div>
-          <div class="tourn-info-box">
-            <div class="tib-label">Seyirci</div>
-            <div class="tib-val" style="font-size:.72rem">~18.000 kapasite</div>
-          </div>
-        </div>
-        <div style="font-family:'Orbitron',monospace;font-size:.6rem;color:var(--muted);letter-spacing:1px;margin-bottom:.5rem">AŞAMALAR</div>
-        <div class="tourn-stages">
-          <div class="stage-pill done">Ön Eleme</div>
-          <div class="stage-pill done">Grup Aşaması</div>
-          <div class="stage-pill done">Çeyrek Final</div>
-          <div class="stage-pill done">Yarı Final</div>
-          <div class="stage-pill winner">Final ✓</div>
-        </div>
-        <div style="font-family:'Orbitron',monospace;font-size:.6rem;color:var(--muted);letter-spacing:1px;margin-bottom:.5rem">KATILIMCI TAKIMLAR</div>
-        <div class="tourn-teams">
-          <div class="team-chip champion">🥇 Team Vitality</div>
-          <div class="team-chip highlight">Natus Vincere</div>
-          <div class="team-chip">FaZe Clan</div>
-          <div class="team-chip">G2 Esports</div>
-          <div class="team-chip">Heroic</div>
-          <div class="team-chip">MOUZ</div>
-          <div class="team-chip">Astralis</div>
-          <div class="team-chip">ENCE</div>
-          <div class="team-chip">Cloud9</div>
-          <div class="team-chip">MIBR</div>
-          <div class="team-chip">Imperial</div>
-          <div class="team-chip">+13</div>
-        </div>
-      </div>
-    </div>
-
-    <!-- VCT Masters London 2025 — SONA ERDİ -->
-    <div class="tourn-card val">
-      <div class="tourn-header">
-        <div class="tourn-icon">⚡</div>
-        <div>
-          <div class="tourn-name">VCT MASTERS LONDON 2025</div>
-          <div class="tourn-sub">Valorant Champions Tour · The O2 Arena, Londra, İngiltere</div>
-          <div class="tourn-badges">
-            <span class="tourn-badge badge-ended">✓ Sona Erdi</span>
-            <span class="tourn-badge badge-game-val">VALORANT</span>
-            <span class="tourn-badge badge-prize">$500.000 Prize Pool</span>
-          </div>
-        </div>
-      </div>
-      <div class="tourn-body">
-        <!-- Winner box -->
-        <div class="winner-box">
-          <div class="winner-trophy">🥇</div>
-          <div>
-            <div class="winner-label">Şampiyon</div>
-            <div class="winner-name">Sentinels</div>
-          </div>
-        </div>
-        <div class="tourn-info-grid" style="margin-bottom:1rem">
-          <div class="tourn-info-box">
-            <div class="tib-label">Tarih</div>
-            <div class="tib-val" style="font-size:.72rem">20 Haz – 6 Tem 2025</div>
-          </div>
-          <div class="tourn-info-box">
-            <div class="tib-label">Format</div>
-            <div class="tib-val" style="font-size:.72rem">12 Takım · Çift Eleme</div>
-          </div>
-          <div class="tourn-info-box">
-            <div class="tib-label">Lokasyon</div>
-            <div class="tib-val" style="font-size:.72rem">Londra, İngiltere 🇬🇧</div>
-          </div>
-          <div class="tourn-info-box">
-            <div class="tib-label">VCT Puanı</div>
-            <div class="tib-val" style="font-size:.72rem">Champions Yolu</div>
-          </div>
-        </div>
-        <div style="font-family:'Orbitron',monospace;font-size:.6rem;color:var(--muted);letter-spacing:1px;margin-bottom:.5rem">AŞAMALAR</div>
-        <div class="tourn-stages">
-          <div class="stage-pill done">Grup A</div>
-          <div class="stage-pill done">Grup B</div>
-          <div class="stage-pill done">Eleme Bracket</div>
-          <div class="stage-pill winner">Grand Final ✓</div>
-        </div>
-        <div style="font-family:'Orbitron',monospace;font-size:.6rem;color:var(--muted);letter-spacing:1px;margin-bottom:.5rem">KATILIMCI TAKIMLAR</div>
-        <div class="tourn-teams">
-          <div class="team-chip champion">🥇 Sentinels</div>
-          <div class="team-chip highlight">Fnatic</div>
-          <div class="team-chip">Team Liquid</div>
-          <div class="team-chip">NRG Esports</div>
-          <div class="team-chip">Paper Rex</div>
-          <div class="team-chip">Cloud9</div>
-          <div class="team-chip">KRÜ Esports</div>
-          <div class="team-chip">LOUD</div>
-          <div class="team-chip">Gen.G</div>
-          <div class="team-chip">T1</div>
-          <div class="team-chip">EDG</div>
-          <div class="team-chip">FUT Esports</div>
-        </div>
-      </div>
-    </div>
-
-  </div><!-- /panel-tourn -->
-
 </div><!-- /content-area -->
 
 <script>
-// ── ACCOUNTS ──────────────────────────────────────────────
-// FIX: Passwords are hashed (SHA-256 via subtle crypto) to avoid plain-text exposure.
-// For demo, we store a pre-computed map. In production this would be server-side.
 const ACCOUNT_HASHES = {
-  'xXSniper99Xx':   '03ac674216f3e15c761ee1a5e255f067953623c8b388b4459e13f978d7c846f4', // 1234
+  'xXSniper99Xx':   '03ac674216f3e15c761ee1a5e255f067953623c8b388b4459e13f978d7c846f4',
   'KaplamaKing':    '03ac674216f3e15c761ee1a5e255f067953623c8b388b4459e13f978d7c846f4',
   'BuildMaster_TR': '03ac674216f3e15c761ee1a5e255f067953623c8b388b4459e13f978d7c846f4',
   'MetaAnalist':    '03ac674216f3e15c761ee1a5e255f067953623c8b388b4459e13f978d7c846f4',
@@ -1331,7 +1130,7 @@ const ACCOUNT_HASHES = {
   'FPSBooster':     '03ac674216f3e15c761ee1a5e255f067953623c8b388b4459e13f978d7c846f4',
   'MapGuru':        '03ac674216f3e15c761ee1a5e255f067953623c8b388b4459e13f978d7c846f4',
   'FarmKing':       '03ac674216f3e15c761ee1a5e255f067953623c8b388b4459e13f978d7c846f4',
-  'admin':          '8c6976e5b5410415bde908bd4dee15dfb167a9c873fc4bb8a81f6f2ab448a918' // admin
+  'admin':          '8c6976e5b5410415bde908bd4dee15dfb167a9c873fc4bb8a81f6f2ab448a918'
 };
 
 async function sha256(str) {
@@ -1339,43 +1138,26 @@ async function sha256(str) {
   return Array.from(new Uint8Array(buf)).map(b => b.toString(16).padStart(2,'0')).join('');
 }
 
-// Runtime: we store hashes for new registrations too
 const runtimeHashes = { ...ACCOUNT_HASHES };
 const registeredUsers = new Set(Object.keys(ACCOUNT_HASHES));
-
 let currentUser = null;
 
-// ── MEMBER COUNTER ────────────────────────────────────────
 function updateMemberCounter() {
   document.getElementById('memberCountEl').textContent = registeredUsers.size;
 }
 updateMemberCounter();
 
-// ── STORAGE (only username, never password) ───────────────
-function saveSession(user) {
-  try { localStorage.setItem('fz_user', user); } catch(e) {}
-}
-function loadSession() {
-  try { return localStorage.getItem('fz_user'); } catch(e) { return null; }
-}
-function clearSession() {
-  try { localStorage.removeItem('fz_user'); } catch(e) {}
-}
+function saveSession(user) { try { localStorage.setItem('fz_user', user); } catch(e) {} }
+function loadSession() { try { return localStorage.getItem('fz_user'); } catch(e) { return null; } }
+function clearSession() { try { localStorage.removeItem('fz_user'); } catch(e) {} }
 
-// ── LOGIN ─────────────────────────────────────────────────
 function quickFill(user, pass) {
   document.getElementById('loginUser').value = user;
   document.getElementById('loginPass').value = pass;
   document.getElementById('loginError').classList.remove('show');
 }
 
-// FIX: Modal close button — only works if already logged in or to dismiss
 function closeLogin() {
-  if (currentUser) {
-    document.getElementById('loginOverlay').classList.add('hidden');
-  }
-  // If not logged in, modal stays (required for posting)
-  // But we allow closing if user just wants to browse
   document.getElementById('loginOverlay').classList.add('hidden');
 }
 
@@ -1393,9 +1175,7 @@ async function doLogin() {
 
   const hash = await sha256(pass);
 
-  // FIX: Registration only for truly new users (not overwriting existing)
   if (!runtimeHashes[user]) {
-    // New user — register with this password
     runtimeHashes[user] = hash;
     registeredUsers.add(user);
     updateMemberCounter();
@@ -1403,7 +1183,6 @@ async function doLogin() {
 
   if (runtimeHashes[user] === hash) {
     currentUser = user;
-    // FIX: Only save username in localStorage, never the password
     if (remember) saveSession(user);
     document.getElementById('loginOverlay').classList.add('hidden');
     applyLogin(user);
@@ -1436,7 +1215,6 @@ function showLogin() {
   document.getElementById('loginOverlay').classList.remove('hidden');
 }
 
-// Auto-login from saved session (username only, no password needed to restore UI)
 (function() {
   const saved = loadSession();
   if (saved && runtimeHashes[saved]) {
@@ -1446,7 +1224,6 @@ function showLogin() {
   }
 })();
 
-// Keyboard shortcuts
 document.getElementById('loginPass').addEventListener('keydown', function(e) {
   if (e.key === 'Enter') doLogin();
 });
@@ -1454,13 +1231,8 @@ document.getElementById('loginUser').addEventListener('keydown', function(e) {
   if (e.key === 'Enter') document.getElementById('loginPass').focus();
 });
 
-// ── POST THREAD (only if logged in) ──────────────────────
 function postThread(game) {
-  // FIX: Guard — only registered users can post
-  if (!currentUser) {
-    showLogin();
-    return;
-  }
+  if (!currentUser) { showLogin(); return; }
   const input = document.getElementById('composeInput-' + game);
   const text = input.value.trim();
   if (!text) return;
@@ -1478,7 +1250,6 @@ function postThread(game) {
     </div>
     <div class="thread-stats"><div class="thread-count">0</div><div>yanıt</div></div>
   `;
-
   list.insertBefore(item, list.firstChild);
   input.value = '';
   input.style.height = '38px';
@@ -1488,23 +1259,11 @@ function escapeHtml(str) {
   return str.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');
 }
 
-// ── TAB SWITCHING ─────────────────────────────────────────
-function switchNav(section) {
-  document.querySelectorAll('.nav-links a').forEach(a => a.classList.remove('active'));
-  if (section === 'forum') {
-    document.getElementById('navForum').classList.add('active');
-  } else {
-    document.getElementById('navTourn').classList.add('active');
-  }
-}
-
 function switchTab(game) {
   document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
   document.querySelectorAll('.game-panel').forEach(p => p.classList.remove('active'));
-
-  const btn = document.querySelector(`[data-game="${game}"], [data-section="${game}"]`);
+  const btn = document.querySelector(`[data-game="${game}"]`);
   if (btn) btn.classList.add('active');
-
   const panel = document.getElementById('panel-' + game);
   if (panel) panel.classList.add('active');
 }
